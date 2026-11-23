@@ -1,0 +1,178 @@
+{
+  "fictional": true,
+  "limits": {
+    "max_hours": 5,
+    "max_dollars": 60,
+    "hard_constraints": [
+      "Get permission before publishing examples or illustrations."
+    ]
+  },
+  "alternative": {
+    "name": "Keep the time and money available",
+    "hours": 0,
+    "dollars": 0,
+    "scenarios": [
+      {
+        "name": "Regular plans",
+        "probability": 1,
+        "low": 1,
+        "high": 1,
+        "outcome": {
+          "immediate": {},
+          "future": {}
+        }
+      }
+    ]
+  },
+  "alternative_review": "pass",
+  "opportunities": [
+    {
+      "action": {
+        "name": "Ask a library if it needs help labeling seed packets",
+        "hours": 1,
+        "dollars": 8,
+        "scenarios": [
+          {
+            "name": "No reply",
+            "probability": 0.25,
+            "low": 0.15,
+            "high": 0.45,
+            "outcome": {
+              "immediate": {
+                "enjoyment": -0.6
+              },
+              "future": {}
+            }
+          },
+          {
+            "name": "Get a clearer idea of what help is useful",
+            "probability": 0.5,
+            "low": 0.35,
+            "high": 0.7,
+            "outcome": {
+              "immediate": {
+                "enjoyment": 0.2
+              },
+              "future": {}
+            }
+          },
+          {
+            "name": "Join a recurring seed-library shift",
+            "probability": 0.25,
+            "low": 0.1,
+            "high": 0.45,
+            "outcome": {
+              "immediate": {
+                "connection": 2
+              },
+              "future": {
+                "connection": 2
+              }
+            }
+          }
+        ]
+      },
+      "upside": "Join a recurring seed-library shift",
+      "constraint_review": "pass",
+      "assumption_notes": "A fictional library and invented outcomes."
+    },
+    {
+      "action": {
+        "name": "Ask a local repair cafe what information visitors need",
+        "hours": 0.5,
+        "dollars": 0,
+        "scenarios": [
+          {
+            "name": "No reply",
+            "probability": 0.4,
+            "low": 0.25,
+            "high": 0.55,
+            "outcome": {
+              "immediate": {},
+              "future": {}
+            }
+          },
+          {
+            "name": "Get a useful suggestion",
+            "probability": 0.45,
+            "low": 0.35,
+            "high": 0.6,
+            "outcome": {
+              "immediate": {
+                "learning": 1
+              },
+              "future": {}
+            }
+          },
+          {
+            "name": "Agree on a small trial checklist",
+            "probability": 0.15,
+            "low": 0.05,
+            "high": 0.25,
+            "outcome": {
+              "immediate": {
+                "learning": 1
+              },
+              "future": {
+                "ownership": 4
+              }
+            }
+          }
+        ]
+      },
+      "upside": "Agree on a small trial checklist",
+      "constraint_review": "pass",
+      "assumption_notes": "A fictional repair cafe and invented outcomes."
+    },
+    {
+      "action": {
+        "name": "Build a tiny tool for tracking watering intervals",
+        "hours": 4,
+        "dollars": 0,
+        "scenarios": [
+          {
+            "name": "Get stuck on setup",
+            "probability": 0.45,
+            "low": 0.25,
+            "high": 0.7,
+            "outcome": {
+              "immediate": {
+                "enjoyment": -1
+              },
+              "future": {}
+            }
+          },
+          {
+            "name": "Learn something and finish a rough tool",
+            "probability": 0.4,
+            "low": 0.2,
+            "high": 0.55,
+            "outcome": {
+              "immediate": {
+                "learning": 1.5
+              },
+              "future": {}
+            }
+          },
+          {
+            "name": "Share a useful tool and get concrete feedback",
+            "probability": 0.15,
+            "low": 0.05,
+            "high": 0.35,
+            "outcome": {
+              "immediate": {
+                "learning": 2
+              },
+              "future": {
+                "ownership": 3
+              }
+            }
+          }
+        ]
+      },
+      "upside": "Share a useful tool and get concrete feedback",
+      "constraint_review": "pass",
+      "assumption_notes": "A fictional tool trial and invented outcomes."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+:root { color-scheme: light; --bg:#f6f5ee; --ink:#232d25; --muted:#536055; --line:#d5d9cc; --paper:#fffefa; --accent:#264d36; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font:15px/1.5 system-ui,sans-serif; }
+.masthead { padding:14px max(24px,calc((100vw - 1120px)/2)); background:#223529; color:#f0f1e8; display:flex; align-items:center; justify-content:space-between; gap:20px; }
+.brand { font-size:17px; font-weight:700; }
+.masthead span { color:#dbe5d9; font-size:13px; }
+main { max-width:1168px; margin:auto; padding:34px 24px 60px; }
+.heading,.toolbar,.card-head,.actions { display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; }
+.heading { margin-bottom:22px; }
+h1,h2,h3,p { margin:0 0 7px; }
+h1 { font:600 clamp(39px,6vw,65px)/1.08 Georgia,serif; letter-spacing:-.045em; }
+h2 { font-size:19px; }
+h3 { font-size:17px; }
+.heading p,.muted { color:var(--muted); }
+.toolbar,.panel,.card { border:1px solid var(--line); background:var(--paper); border-radius:12px; padding:16px; }
+.toolbar { margin-bottom:25px; }
+.columns { display:grid; grid-template-columns:minmax(0,2fr) minmax(245px,1fr); gap:22px; }
+.panel,.card { margin:0 0 12px; }
+.card-head h3 { margin:0; }
+.card-head { align-items:flex-start; }
+.metrics { display:flex; gap:10px 20px; flex-wrap:wrap; margin:11px 0; }
+.metrics span { font-variant-numeric:tabular-nums; }
+.status { color:#365943; font-weight:650; }
+label { display:flex; flex-direction:column; gap:4px; font-size:13px; font-weight:600; }
+input,select,textarea,button { font:inherit; color:inherit; }
+input,select,textarea { border:1px solid #a9b5a7; border-radius:7px; padding:7px 8px; min-width:0; background:white; width:100%; }
+input[type=checkbox] { width:auto; align-self:flex-start; }
+button { cursor:pointer; border:1px solid #a9b5a7; border-radius:7px; padding:7px 12px; background:white; }
+button.primary { background:var(--accent); border-color:var(--accent); color:white; }
+button:hover { filter:brightness(.94); }
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible { outline:2px solid #277944; outline-offset:2px; }
+.field-grid,.weight-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:9px; margin:10px 0; }
+.scenario { padding:10px; border:1px solid var(--line); border-radius:8px; margin:9px 0; }
+.scenario summary { cursor:pointer; font-weight:650; }
+.scenario .field-grid { grid-template-columns:repeat(3,minmax(0,1fr)); }
+textarea { min-height:65px; resize:vertical; }
+.saved-row { margin:8px 0; }
+.saved-row button { width:100%; text-align:left; }
+#context { margin-bottom:12px; }
+#error { margin:10px 0; padding:10px; border:1px solid #d9a597; border-radius:8px; background:#fbebe6; color:#772d1e; }
+#editor { margin-top:20px; scroll-margin-top:16px; }
+.outcome { white-space:pre-wrap; overflow-wrap:anywhere; }
+.info { border-top:1px solid var(--line); margin-top:10px; padding-top:10px; }
+.log { margin-top:10px; }
+@media (max-width:760px) { .columns { grid-template-columns:1fr; } main { padding:24px 14px; } .masthead { padding:12px 14px; } }
+body { font-size:16px; background:#edf2ed; }
+label { font-size:.875rem; }
+.capture { background:#e0ece3; border:1px solid #b5cbbd; padding:22px; border-radius:14px; margin-bottom:18px; }
+.capture p { color:var(--muted); margin-bottom:12px; }
+.capture textarea { min-height:78px; }
+.capture-controls { display:flex; gap:12px; flex-wrap:wrap; align-items:flex-end; margin-top:10px; }
+.capture-controls label { min-width:125px; }
+.reserve { flex-direction:row; align-items:flex-start; margin:8px 0; gap:8px; }
+.reserve input { margin-top:5px; }
+.plan-result { font-variant-numeric:tabular-nums; }
+#discover-form { display:flex; gap:10px; align-items:end; flex-wrap:wrap; }
+#discover-form label { flex:1; min-width:170px; }
+.discovery-context { margin-top:12px; overflow-wrap:anywhere; }
+.idea { margin-top:10px; padding:12px; border:1px solid var(--line); border-radius:9px; }
+#planner form > label { margin-bottom:8px; }

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Asymmetry Engine</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<link rel="stylesheet" href="style.css">
+<script src="engine.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<header class="masthead"><div class="brand">Asymmetry Engine</div><span>Local workspace</span></header>
+<main>
+  <div class="heading"><div><h1>Your shortlist</h1><p>Compare the upside, the cost, and what could change your mind.</p></div><button id="add" class="primary">+ Add opportunity</button></div>
+  <section class="capture" aria-labelledby="capture-title">
+    <h2 id="capture-title">What are you considering?</h2>
+    <p>Describe a situation, idea, or decision. Start with a draft you can adjust.</p>
+    <form id="capture-form">
+      <label class="capture-label">Situation<textarea id="situation" required maxlength="1200" placeholder="I could build a small watering tracker and ask a community garden to try it."></textarea></label>
+      <div class="capture-controls">
+        <label>Focus<select id="focus"><option value="auto">Suggest from text</option><option value="learning">Learning</option><option value="ownership">Ownership</option><option value="connection">Connection</option><option value="enjoyment">Enjoyment</option></select></label>
+        <label>Hours, if known<input id="capture-hours" type="number" min="0" step="any" placeholder="Optional"></label>
+        <button class="primary">Draft opportunity</button>
+      </div>
+    </form>
+  </section>
+  <div id="error" role="alert" hidden></div>
+  <section class="toolbar" aria-label="Shortlist controls">
+    <div class="actions"><label>Shortlist name <input id="title" value="First shortlist"></label><label>Compare against <input id="alternative"></label></div>
+    <div class="actions"><button id="save">Save shortlist</button><button id="new">New shortlist</button><button id="demo">Load example</button><button id="import">Import bets</button><input id="import-file" type="file" accept=".json,application/json" hidden></div>
+  </section>
+  <div class="columns">
+    <div>
+      <section class="panel discovery" aria-labelledby="discover-title">
+        <h2 id="discover-title">Find bigger-upside bets</h2>
+        <p class="muted">Turn a project, goal, or connection into a small move that could open a larger opportunity.</p>
+        <form id="discover-form">
+          <label>Your starting point <input id="discovery-seed" maxlength="180" placeholder="A demo, a person you know, or a bottleneck"></label>
+          <button class="primary">Find bets</button>
+        </form>
+        <div id="discovery-results" aria-live="polite"></div>
+      </section>
+      <section aria-labelledby="rank-title"><h2 id="rank-title">Opportunities</h2><p id="context" class="muted"></p><div id="cards"></div></section>
+      <section class="panel" id="editor" hidden aria-labelledby="editor-title"></section>
+    </div>
+    <aside>
+      <section class="panel"><h2>What matters</h2><p class="muted">Edit the working weights and see the ranking update.</p><div id="weights"></div></section>
+      <section class="panel"><h2>Plan your time</h2><p class="muted">Pin any commitments, then compare whole-bet combinations and allocate the hours left.</p><div id="planner"></div></section>
+      <section class="panel"><h2>Saved shortlists</h2><p id="storage" class="muted">Saved in this browser.</p><div id="saved"></div></section>
+    </aside>
+  </div>
+</main>
+</body>
+</html>
