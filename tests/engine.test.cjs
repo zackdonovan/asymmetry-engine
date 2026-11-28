@@ -68,3 +68,16 @@ test('value of information rejects malformed input and detects upside',()=>{
   assert.equal(information(rows,{cost:.2,positive_likelihoods:[0,1]}).net_information_value,.8);
   assert.throws(()=>information(rows,{cost:0,positive_likelihoods:[1]}),/signal probabilities/);
 });
+
+test('published watering-tool example evaluates the supplied binary test',()=>{
+  const result=scoreShortlist(demo()).opportunities.find(row=>row.name.includes('watering'));
+  const close=(actual,expected)=>assert.ok(Math.abs(actual-expected)<1e-10);
+  // The three net payoffs are -2, .5 and 4 with probabilities .45, .4 and .15.
+  close(result.expected_delta,-.1);
+  close(result.break_even_probability,7/41);
+  // Positive-signal joint payoff is -.09 + .044 + .48. The negative branch uses the fallback.
+  close(result.information.branches.positive.probability,.253);
+  assert.equal(result.information.branches.negative.choice,'fallback');
+  close(result.information.break_even_test_cost,.434);
+  close(result.information.net_information_value,.254);
+});
