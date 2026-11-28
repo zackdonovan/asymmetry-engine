@@ -172,7 +172,8 @@
       },
       "upside": "Share a useful tool and get concrete feedback",
       "constraint_review": "pass",
-      "assumption_notes": "A fictional tool trial and invented outcomes."
+      "assumption_notes": "A fictional tool trial and invented outcomes.",
+      "test": {"cost": 0.18, "positive_likelihoods": [0.10, 0.22, 0.80]}
     }
   ]
 }

@@ -649,7 +649,6 @@ async function setup() {
     sample = await request("/api/demo");
     defaults = (await request("/api/screen", sample)).profiles[0];
     sample.opportunities.forEach(entry => {entry.id = crypto.randomUUID();});
-    sample.opportunities[2].test = {cost:.18, positive_likelihoods:[.10,.22,.80]};
     start(blank(), "My shortlist");
     renderSaved();
     $("add").onclick = () => edit();

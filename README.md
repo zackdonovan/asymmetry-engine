@@ -25,3 +25,11 @@ there’s no backend, analytics, or account. the page reads the included demo fi
 ```sh
 node --test tests/*.test.cjs
 ```
+
+## reproducibility
+
+```sh
+node scripts/baseline.cjs
+```
+
+Use Node 24. The command reports the six-hour fictional example and two synthetic 16-candidate workloads as JSON. An optional positive integer argument sets the timing sample count. See [Project audit](PROJECT_AUDIT.md) and [Research roadmap](ROADMAP.md) for the measured baseline, assumptions and evaluation plan.
