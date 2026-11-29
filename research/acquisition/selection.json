@@ -1,0 +1,28 @@
+{
+  "1": {
+    "contender": "regret_reduction",
+    "baseline": "ev",
+    "query_baseline": "random_preference",
+    "development_means": {
+      "ev": 0.034966078052449605,
+      "random_preference": 0.052730785105565676,
+      "raw_uncertainty": 0.06681100680601851,
+      "evsi": 0.032881620019983786,
+      "regret_reduction": 0.032763097989400386,
+      "lookahead": 0.032881620019983786
+    }
+  },
+  "2": {
+    "contender": "regret_reduction",
+    "baseline": "ev",
+    "query_baseline": "random_preference",
+    "development_means": {
+      "ev": 0.034966078052449605,
+      "random_preference": 0.06877059370426973,
+      "raw_uncertainty": 0.0978879990180174,
+      "evsi": 0.03251374563587077,
+      "regret_reduction": 0.03243105549689861,
+      "lookahead": 0.032467223099971944
+    }
+  }
+}

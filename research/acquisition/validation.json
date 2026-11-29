@@ -1,0 +1,18 @@
+{
+  "counts": {
+    "truth": 256,
+    "terminal": 1408,
+    "evsi": 24,
+    "regret_reduction": 24,
+    "lookahead": 24
+  },
+  "max_absolute_errors": {
+    "truth": 1.4210854715202004e-14,
+    "terminal": 3.197442310920451e-14,
+    "evsi": 1.7763568394002505e-14,
+    "regret_reduction": 6.661338147750939e-16,
+    "lookahead": 1.7763568394002505e-14
+  },
+  "complementarity_lookahead_points": 0.22000000000000006,
+  "seconds": 6.540538278999975
+}

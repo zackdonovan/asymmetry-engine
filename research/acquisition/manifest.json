@@ -1,0 +1,9 @@
+{
+  "development": {"seed": 321191, "families": 120, "shape": [2, 4]},
+  "heldout": {"seed": 9437281, "families": 600, "shape": [3, 6]},
+  "strata": ["moderate", "noisy", "misspecified", "correlated", "uninformative", "cheap", "mixed_cost", "unaffordable"],
+  "horizons": [1, 2],
+  "bootstrap_seed": 7147952,
+  "bootstrap_replicates": 4000,
+  "target": 0.10
+}
