@@ -1,0 +1,22 @@
+{
+  "baseline": "historical_evsi",
+  "contender": "trained_bank_directed",
+  "mean_regret": {
+    "greedy": 84.95122916666668,
+    "static_ev": 77.18253489583333,
+    "thompson": 73.98106510416666,
+    "bayes_ev": 56.616142708333335,
+    "evsi": 58.884815624999995,
+    "lookahead": 59.47026927083334,
+    "bank_ev": 55.610053645833325,
+    "bank_evsi": 52.369719791666654,
+    "bank_lookahead": 52.58634479166667,
+    "historical_evsi": 51.72259583333334,
+    "sentinel": 57.804063020833325,
+    "directed": 52.541077083333334,
+    "trained_bank_evsi": 51.43605937499999,
+    "trained_bank_directed": 51.33114531249999,
+    "probe_blind": 67.59893645833333,
+    "risk_neutral": 52.75456875
+  }
+}

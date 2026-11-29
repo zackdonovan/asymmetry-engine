@@ -33,3 +33,10 @@ node scripts/baseline.cjs
 ```
 
 Use Node 24. The command reports the six-hour fictional example and two synthetic 16-candidate workloads as JSON. An optional positive integer argument sets the timing sample count. See [Project audit](PROJECT_AUDIT.md) and [Research roadmap](ROADMAP.md) for the measured baseline, assumptions and evaluation plan.
+
+## decision science research
+
+The research benchmarks progress from [fixed allocation](research/RESULTS.md)
+to [targeted information acquisition](research/acquisition/README.md) and
+[sequential opportunity decisions](research/sequential/README.md). Each includes
+a protocol, seeded experiments, validation and results.
