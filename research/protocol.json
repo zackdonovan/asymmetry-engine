@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "development": {"seed": 18473, "families": 35, "siblings": 2, "shape": [2, 5]},
+  "heldout": {"seed": 37631, "families": 500, "siblings": 2, "shape": [3, 6]},
+  "validation": {"seed": 11627, "cases": 1024},
+  "bootstrap": {"seed": 49751, "replicates": 4000},
+  "strata": ["nominal", "moderate", "preference", "misspecified", "correlated", "tight"],
+  "baseline_pool": ["all_flex", "greedy", "ev", "legacy"],
+  "contenders": ["fixed", "regret", "fixed_shared", "regret_shared"],
+  "primary_stratum": "moderate",
+  "minimum_relative_gain": 0.10,
+  "maximum_nominal_degradation": 0.05,
+  "score_tolerance": 1e-8,
+  "span_floor": 1e-8
+}
