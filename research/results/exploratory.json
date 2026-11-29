@@ -1,0 +1,104 @@
+{
+  "nominal": {
+    "changed_family_share": 0.646,
+    "mean_gain_when_changed": -0.00720362277832105,
+    "loss_share_when_changed": 0.9938080495356038,
+    "changes": {
+      "commitment": {
+        "draws": 92,
+        "mean_gain": -0.026337554420184543
+      },
+      "flex_only": {
+        "draws": 554,
+        "mean_gain": -0.004026146765592817
+      }
+    },
+    "fixed_joint_agreement": 0.996,
+    "regret_joint_agreement": 0.602
+  },
+  "moderate": {
+    "changed_family_share": 0.63,
+    "mean_gain_when_changed": -0.008180995657284603,
+    "loss_share_when_changed": 0.5746031746031746,
+    "changes": {
+      "commitment": {
+        "draws": 128,
+        "mean_gain": -0.03008742922998778
+      },
+      "flex_only": {
+        "draws": 502,
+        "mean_gain": -0.002595291479384191
+      }
+    },
+    "fixed_joint_agreement": 0.996,
+    "regret_joint_agreement": 0.608
+  },
+  "preference": {
+    "changed_family_share": 0.658,
+    "mean_gain_when_changed": -0.007116738528415158,
+    "loss_share_when_changed": 0.6139817629179332,
+    "changes": {
+      "commitment": {
+        "draws": 102,
+        "mean_gain": -0.026739140018635785
+      },
+      "flex_only": {
+        "draws": 556,
+        "mean_gain": -0.003516945449273963
+      }
+    },
+    "fixed_joint_agreement": 0.998,
+    "regret_joint_agreement": 0.61
+  },
+  "misspecified": {
+    "changed_family_share": 0.616,
+    "mean_gain_when_changed": -0.0058444721117931996,
+    "loss_share_when_changed": 0.926948051948052,
+    "changes": {
+      "commitment": {
+        "draws": 86,
+        "mean_gain": -0.022142932058490633
+      },
+      "flex_only": {
+        "draws": 530,
+        "mean_gain": -0.003199816346857389
+      }
+    },
+    "fixed_joint_agreement": 0.998,
+    "regret_joint_agreement": 0.59
+  },
+  "correlated": {
+    "changed_family_share": 0.638,
+    "mean_gain_when_changed": -0.0065266008355240115,
+    "loss_share_when_changed": 0.9263322884012539,
+    "changes": {
+      "commitment": {
+        "draws": 98,
+        "mean_gain": -0.02217786953044551
+      },
+      "flex_only": {
+        "draws": 540,
+        "mean_gain": -0.0036861854057049243
+      }
+    },
+    "fixed_joint_agreement": 0.998,
+    "regret_joint_agreement": 0.606
+  },
+  "tight": {
+    "changed_family_share": 0.708,
+    "mean_gain_when_changed": -0.006631534877854275,
+    "loss_share_when_changed": 0.6426553672316384,
+    "changes": {
+      "commitment": {
+        "draws": 60,
+        "mean_gain": -0.03896019731298281
+      },
+      "flex_only": {
+        "draws": 648,
+        "mean_gain": -0.003638140207934966
+      }
+    },
+    "fixed_joint_agreement": 1.0,
+    "regret_joint_agreement": 0.666
+  }
+}
