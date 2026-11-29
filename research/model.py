@@ -42,7 +42,7 @@ class Case:
             raise ValueError("invalid numeric array")
         for x in (self.hours, self.dollars, self.scales, self.rates, self.caps,
                   self.p, self.radius, self.weights, [self.time, self.cash, self.price]):
-            if any(not 0 <= value <= 1e6 for value in x):
+            if any(not 0 <= value <= 1e6 for value in np.asarray(x).flat):
                 raise ValueError("invalid nonnegative quantity")
         if (self.p - self.radius < 0).any() or (self.p + self.radius > 1).any():
             raise ValueError("invalid probability interval")
