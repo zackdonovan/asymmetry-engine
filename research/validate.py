@@ -141,13 +141,24 @@ def fixed_oracle(case):
                        options={"ftol": 1e-11})
         x = fit.x[:2]
         assert sum(x) <= residual + TOL, fit.message
-        g = gradients(x)
-        lp = linprog([0., 0., -1.], A_ub=np.vstack((np.c_[-g, np.ones(5)], [1, 1, 0])),
-                     b_ub=np.r_[values(x) - g @ x, residual],
-                     bounds=[(0., c) for c in case.caps] + [(None, None)], method="highs")
-        assert lp.success
-        compare(min(values(x)), -lp.fun)
-        best = max(best, min(values(x)))
+        lower = min(values(x))
+        matrix = [[1., 1., 0.]]
+        limits = [residual]
+        for _ in range(80):
+            g = gradients(x)
+            matrix.extend(np.c_[-g, np.ones(5)])
+            limits.extend(values(x) - g @ x)
+            lp = linprog([0., 0., -1.], A_ub=matrix, b_ub=limits,
+                         bounds=[(0., c) for c in case.caps] + [(None, None)],
+                         method="highs", options={"primal_feasibility_tolerance": 1e-10,
+                                                   "dual_feasibility_tolerance": 1e-10})
+            assert lp.success
+            x = lp.x[:2]
+            lower = max(lower, min(values(x)))
+            if -lp.fun - lower <= 1e-10 * max(1, abs(lower)):
+                break
+        compare(lower, -lp.fun)
+        best = max(best, lower)
     return best
 
 
