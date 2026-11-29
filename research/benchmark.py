@@ -182,7 +182,7 @@ def run(split):
     cfg = PROTOCOL[split]
     start = time.perf_counter()
     with (ROOT / "results" / f"{split}-raw.jsonl.gz").open("wb") as raw:
-        with gzip.GzipFile(fileobj=raw, filename="", mtime=0) as stream:
+        with gzip.GzipFile(fileobj=raw, filename="", mode="wb", mtime=0) as stream:
             for stratum, sequence in zip(PROTOCOL["strata"], np.random.SeedSequence(cfg["seed"]).spawn(6)):
                 for family, seed in enumerate(sequence.spawn(cfg["families"])):
                     rng = np.random.default_rng(seed)

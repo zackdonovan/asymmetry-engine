@@ -72,13 +72,23 @@ def summarize(heldout, chosen):
         baseline, contender = chosen["baseline"], chosen["contender"]
         a, b = (metric(rows, name, "normalized").mean(axis=1) for name in (baseline, contender))
         paired = (a-b)[indices].mean(axis=1)
-        effects[stratum] = dict(absolute=(a-b).mean(), absolute_ci=interval(paired),
-                                relative=(a-b).mean()/a.mean(),
-                                relative_ci=interval(paired/a[indices].mean(axis=1)))
+        baseline_mean = a.mean()
+        boot_baseline = a[indices].mean(axis=1)
+        floor = PROTOCOL["span_floor"]
+        effects[stratum] = dict(
+            baseline_mean=baseline_mean, contender_mean=b.mean(),
+            absolute=(a-b).mean(), absolute_ci=interval(paired),
+            relative=(a-b).mean()/baseline_mean if baseline_mean > floor else None,
+            relative_ci=interval(paired/boot_baseline) if min(boot_baseline) > floor else None,
+        )
     moderate = effects[PROTOCOL["primary_stratum"]]
-    passed = (moderate["relative"] >= PROTOCOL["minimum_relative_gain"]
+    nominal = effects["nominal"]
+    nominal_limit = (nominal["baseline_mean"] * (1 + PROTOCOL["maximum_nominal_degradation"])
+                     if nominal["baseline_mean"] > PROTOCOL["span_floor"] else PROTOCOL["span_floor"])
+    passed = (moderate["relative"] is not None
+              and moderate["relative"] >= PROTOCOL["minimum_relative_gain"]
               and moderate["absolute_ci"][0] > 0
-              and effects["nominal"]["relative"] >= -PROTOCOL["maximum_nominal_degradation"]
+              and nominal["contender_mean"] <= nominal_limit
               and all(p["violations"] == 0 for r in report.values() for p in r["policies"].values()))
     aggregate = {name: dict(mean=np.mean([r["policies"][name]["mean"] for r in report.values()]),
                             mean_ci=interval(np.mean(bootstrap_avg[name], axis=0)),
