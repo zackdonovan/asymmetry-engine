@@ -43,8 +43,8 @@ def policy_metrics(cases, name):
     result["ece"] = float(np.abs(bins[:, 1]-bins[:, 2]).sum()/bins[:, 0].sum())
     result["p95_regret"] = float(np.quantile([r["regret"] for r in samples], .95))
     result["p05_utility"] = float(np.quantile([r["utility"] for r in samples], .05))
-    result["utility_per_hour"] = result["utility"]/result["hours"]
-    result["utility_per_cash"] = result["utility"]/result["cash"]
+    for metric, resource in (("utility_per_hour", "hours"), ("utility_per_cash", "cash")):
+        result[metric] = result["utility"]/result[resource] if result[resource] else None
     return result
 
 
