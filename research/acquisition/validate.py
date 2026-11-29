@@ -7,7 +7,8 @@ from time import perf_counter
 import numpy as np
 from scipy.optimize import minimize_scalar
 
-from study import MANIFEST, Planner, ROOT, family, oracle
+from study import MANIFEST, Menu, Planner, ROOT, family, oracle
+from model import Case
 
 
 def scalar_reference(menu, masses, history):
@@ -69,6 +70,28 @@ def exhaustive(menu, span, normalized, horizon):
     return visit((), horizon)
 
 
+def check_complementarity():
+    """Each bit alone is worthless. Its parity with the other bit is useful."""
+    c = Case(1, ("bet",), ("bet",), (), np.array([1]), np.array([0]), 2, 1,
+             np.zeros(2), np.ones(2), np.zeros(2), np.array([[[-1, -1], [1, 1]]]),
+             np.array([.5]), np.array([.25]), np.ones((5, 2)), 1.).checked()
+    bits = np.array(list(product((0, 1), repeat=2)))
+    probabilities = (.25 + .5 * (bits[:, 0] != bits[:, 1]))[:, None]
+    signals = .1 + .8 * bits
+    menu = Menu(c, np.full(4, .25), np.ones((4, 2)), probabilities, bits, signals,
+                signals, np.zeros(2), np.full(2, .05), np.arange(2))
+    planner = Planner(menu)
+    _, planner.span = oracle(menu)
+    assert planner.search((), 2, "evsi")[1] is None
+    score, query = planner.search((), 2, "lookahead")
+    assert query == 0
+    np.testing.assert_allclose(score, .22, atol=1e-10, rtol=0)
+    np.testing.assert_allclose(score, exhaustive(menu, planner.span, False, 2),
+                               atol=1e-10, rtol=0)
+    planner.clear()
+    return score
+
+
 def check():
     start = perf_counter()
     rng = np.random.default_rng(790711)
@@ -111,7 +134,9 @@ def check():
                     assert planner.search((), 2, policy)[1] is None
             assert planner.search((), 2, "lookahead")[0] >= planner.search((), 1, "evsi")[0] - 1e-10
             planner.clear()
-    return dict(counts=counts, max_absolute_errors=errors, seconds=perf_counter() - start)
+    return dict(counts=counts, max_absolute_errors=errors,
+                complementarity_lookahead_points=check_complementarity(),
+                seconds=perf_counter() - start)
 
 
 if __name__ == "__main__":

@@ -1,0 +1,3696 @@
+{
+  "1": {
+    "moderate": {
+      "policies": {
+        "ev": {
+          "points": 0.5657184320677682,
+          "regret": 0.04153282835803598,
+          "worst": 0.1635014461143185,
+          "worst_points": 2.0914934089340056,
+          "changed": 0.0,
+          "commitments_changed": 0.0,
+          "signal_changed": 0.0,
+          "queries": 0.0,
+          "queried": 0.0,
+          "hours": 0.0,
+          "cash": 0.0,
+          "violations": 0,
+          "ms": 0.08403219666666667,
+          "solves": 1.0,
+          "ci": [
+            0.03862012574270106,
+            0.04445125137753837
+          ],
+          "max_regret": 0.6854835397438619,
+          "max_points": 8.837668918429154,
+          "p95_family_worst": 0.41210341466794176,
+          "ms_median": 0.0755315,
+          "ms_p95": 0.12267999999999998,
+          "net_points_saved_per_query": null,
+          "net_points_saved_per_hour": null
+        },
+        "random_preference": {
+          "points": 0.6416598123787225,
+          "regret": 0.046836431307353,
+          "worst": 0.18996014012276077,
+          "worst_points": 2.4482184339544757,
+          "changed": 0.9392999999999999,
+          "commitments_changed": 0.08656666666666667,
+          "signal_changed": 0.6219000000000001,
+          "queries": 1.0,
+          "queried": 1.0,
+          "hours": 0.125,
+          "cash": 0.0,
+          "violations": 0,
+          "ms": 0.27536978666666667,
+          "solves": 3.0,
+          "ci": [
+            0.04378496946529547,
+            0.049881616939803176
+          ],
+          "max_regret": 0.7116391833829173,
+          "max_points": 13.052249171231356,
+          "p95_family_worst": 0.446642991768199,
+          "ms_median": 0.2527785,
+          "ms_p95": 0.39419009999999993,
+          "net_points_saved_per_query": -0.07594138031095432,
+          "net_points_saved_per_hour": -0.6075310424876346
+        },
+        "raw_uncertainty": {
+          "points": 0.9615522223953163,
+          "regret": 0.07024899571837835,
+          "worst": 0.22254479933535076,
+          "worst_points": 2.983771225025881,
+          "changed": 0.9433333333333334,
+          "commitments_changed": 0.17666666666666667,
+          "signal_changed": 0.0975,
+          "queries": 1.0,
+          "queried": 1.0,
+          "hours": 0.25,
+          "cash": 1.0,
+          "violations": 0,
+          "ms": 0.2757331416666667,
+          "solves": 3.0,
+          "ci": [
+            0.06647471761266115,
+            0.07414229673492632
+          ],
+          "max_regret": 0.7366125539225329,
+          "max_points": 10.589917290124387,
+          "p95_family_worst": 0.4929525970365789,
+          "ms_median": 0.253024,
+          "ms_p95": 0.4182270999999999,
+          "net_points_saved_per_query": -0.3958337903275482,
+          "net_points_saved_per_hour": -1.5833351613101927
+        },
+        "evsi": {
+          "points": 0.5101015576953781,
+          "regret": 0.03759717690441366,
+          "worst": 0.18676108063828864,
+          "worst_points": 2.4742521268763555,
+          "changed": 0.24083333333333334,
+          "commitments_changed": 0.12703333333333333,
+          "signal_changed": 0.1349,
+          "queries": 0.25333333333333335,
+          "queried": 0.25333333333333335,
+          "hours": 0.059583333333333335,
+          "cash": 0.22333333333333333,
+          "violations": 0,
+          "ms": 0.80579469,
+          "solves": 14.013333333333334,
+          "ci": [
+            0.035055779633446735,
+            0.040147579057033915
+          ],
+          "max_regret": 0.7897842790820975,
+          "max_points": 11.075854893584001,
+          "p95_family_worst": 0.4660403834579831,
+          "ms_median": 0.7669735,
+          "ms_p95": 1.1237266,
+          "net_points_saved_per_query": 0.21954029357522384,
+          "net_points_saved_per_hour": 0.9334300593967559
+        },
+        "regret_reduction": {
+          "points": 0.5115934266330531,
+          "regret": 0.03741966305441448,
+          "worst": 0.1862847754433985,
+          "worst_points": 2.527664746858179,
+          "changed": 0.6508333333333334,
+          "commitments_changed": 0.13689999999999997,
+          "signal_changed": 0.19533333333333333,
+          "queries": 0.27,
+          "queried": 0.27,
+          "hours": 0.06270833333333334,
+          "cash": 0.23166666666666666,
+          "violations": 0,
+          "ms": 0.7959517333333334,
+          "solves": 14.013333333333334,
+          "ci": [
+            0.03490585222992275,
+            0.039951993470326935
+          ],
+          "max_regret": 0.7376830713284589,
+          "max_points": 17.794805913621794,
+          "p95_family_worst": 0.46171103711408745,
+          "ms_median": 0.7724215,
+          "ms_p95": 1.11969705,
+          "net_points_saved_per_query": 0.2004629830915374,
+          "net_points_saved_per_hour": 0.8631230102545929
+        },
+        "lookahead": {
+          "points": 0.5101015576953781,
+          "regret": 0.03759717690441366,
+          "worst": 0.18676108063828864,
+          "worst_points": 2.4742521268763555,
+          "changed": 0.24083333333333334,
+          "commitments_changed": 0.12703333333333333,
+          "signal_changed": 0.1349,
+          "queries": 0.25333333333333335,
+          "queried": 0.25333333333333335,
+          "hours": 0.059583333333333335,
+          "cash": 0.22333333333333333,
+          "violations": 0,
+          "ms": 0.7962061766666667,
+          "solves": 14.013333333333334,
+          "ci": [
+            0.035055779633446735,
+            0.040147579057033915
+          ],
+          "max_regret": 0.7897842790820975,
+          "max_points": 11.075854893584001,
+          "p95_family_worst": 0.4660403834579831,
+          "ms_median": 0.764975,
+          "ms_p95": 1.0841838999999998,
+          "net_points_saved_per_query": 0.21954029357522384,
+          "net_points_saved_per_hour": 0.9334300593967559
+        }
+      },
+      "comparisons": {
+        "baseline": {
+          "policy": "ev",
+          "contender": "regret_reduction",
+          "absolute": 0.004113165303621477,
+          "absolute_ci": [
+            0.0033702022627512523,
+            0.0049320818046154945
+          ],
+          "relative": 0.09903407656622176,
+          "relative_ci": [
+            0.08391216822313369,
+            0.11488369868298233
+          ],
+          "meets_target": false
+        },
+        "query_baseline": {
+          "policy": "random_preference",
+          "contender": "regret_reduction",
+          "absolute": 0.009416768252938516,
+          "absolute_ci": [
+            0.008356327019898458,
+            0.0106436200857301
+          ],
+          "relative": 0.20105648509262386,
+          "relative_ci": [
+            0.18251229444617556,
+            0.22114469530468128
+          ],
+          "meets_target": true
+        }
+      },
+      "normalized_objective_acquisition": {
+        "absolute": 0.004019428620992862,
+        "ci": [
+          0.00330042950008393,
+          0.004816005755635589
+        ]
+      }
+    },
+    "noisy": {
+      "policies": {
+        "ev": {
+          "points": 0.5577086690382121,
+          "regret": 0.04164705703619368,
+          "worst": 0.16383824951211914,
+          "worst_points": 2.064402622483639,
+          "changed": 0.0,
+          "commitments_changed": 0.0,
+          "signal_changed": 0.0,
+          "queries": 0.0,
+          "queried": 0.0,
+          "hours": 0.0,
+          "cash": 0.0,
+          "violations": 0,
+          "ms": 0.08138598166666666,
+          "solves": 1.0,
+          "ci": [
+            0.03841265209009313,
+            0.045036759152684555
+          ],
+          "max_regret": 1.0000000000000002,
+          "max_points": 9.237466473888787,
+          "p95_family_worst": 0.4240799190667329,
+          "ms_median": 0.07548099999999999,
+          "ms_p95": 0.11785559999999996,
+          "net_points_saved_per_query": null,
+          "net_points_saved_per_hour": null
+        },
+        "random_preference": {
+          "points": 0.6839291552715618,
+          "regret": 0.05014882280180038,
+          "worst": 0.1779837663515837,
+          "worst_points": 2.278510727950744,
+          "changed": 0.94746,
+          "commitments_changed": 0.03508,
+          "signal_changed": 0.58008,
+          "queries": 1.0,
+          "queried": 1.0,
+          "hours": 0.125,
+          "cash": 0.0,
+          "violations": 0,
+          "ms": 0.26515686166666663,
+          "solves": 3.0,
+          "ci": [
+            0.04677375788171212,
+            0.053648674154919106
+          ],
+          "max_regret": 0.7064491947525664,
+          "max_points": 15.129780128114447,
+          "p95_family_worst": 0.4517127649463793,
+          "ms_median": 0.25356500000000004,
+          "ms_p95": 0.37371304999999994,
+          "net_points_saved_per_query": -0.1262204862333497,
+          "net_points_saved_per_hour": -1.0097638898667975
+        },
+        "raw_uncertainty": {
+          "points": 1.0527069903078525,
+          "regret": 0.07726295802583179,
+          "worst": 0.2124951944658273,
+          "worst_points": 2.7617178903546424,
+          "changed": 0.95,
+          "commitments_changed": 0.11083333333333334,
+          "signal_changed": 0.029166666666666667,
+          "queries": 1.0,
+          "queried": 1.0,
+          "hours": 0.25,
+          "cash": 1.0,
+          "violations": 0,
+          "ms": 0.27032843166666665,
+          "solves": 3.0,
+          "ci": [
+            0.07274239443957026,
+            0.08190847312330721
+          ],
+          "max_regret": 0.7446070979104882,
+          "max_points": 15.489912077405677,
+          "p95_family_worst": 0.487714534016674,
+          "ms_median": 0.254411,
+          "ms_p95": 0.39143029999999984,
+          "net_points_saved_per_query": -0.4949983212696404,
+          "net_points_saved_per_hour": -1.9799932850785615
+        },
+        "evsi": {
+          "points": 0.5574275237548229,
+          "regret": 0.04162057357573344,
+          "worst": 0.16394763864374637,
+          "worst_points": 2.066258668422209,
+          "changed": 0.0057933333333333335,
+          "commitments_changed": 0.0033333333333333335,
+          "signal_changed": 0.003253333333333334,
+          "queries": 0.006666666666666667,
+          "queried": 0.006666666666666667,
+          "hours": 0.00125,
+          "cash": 0.0033333333333333335,
+          "violations": 0,
+          "ms": 0.7864115416666666,
+          "solves": 13.916666666666666,
+          "ci": [
+            0.038403856252412834,
+            0.0450087400124226
+          ],
+          "max_regret": 1.0000000000000002,
+          "max_points": 9.237466473888787,
+          "p95_family_worst": 0.4240799190667329,
+          "ms_median": 0.7712645,
+          "ms_p95": 1.0876071999999999,
+          "net_points_saved_per_query": 0.0421717925083942,
+          "net_points_saved_per_hour": 0.22491622671143574
+        },
+        "regret_reduction": {
+          "points": 0.559694960032176,
+          "regret": 0.041173084866516226,
+          "worst": 0.1624658882158579,
+          "worst_points": 2.079868510740204,
+          "changed": 0.5566266666666667,
+          "commitments_changed": 0.02904666666666667,
+          "signal_changed": 0.004046666666666667,
+          "queries": 0.008333333333333333,
+          "queried": 0.008333333333333333,
+          "hours": 0.0014583333333333336,
+          "cash": 0.0033333333333333335,
+          "violations": 0,
+          "ms": 0.7898602316666666,
+          "solves": 13.916666666666666,
+          "ci": [
+            0.03815236921256735,
+            0.044260231348994136
+          ],
+          "max_regret": 0.6930124447026094,
+          "max_points": 9.268398010674396,
+          "p95_family_worst": 0.433643905224868,
+          "ms_median": 0.766157,
+          "ms_p95": 1.1347321499999996,
+          "net_points_saved_per_query": -0.23835491927566288,
+          "net_points_saved_per_hour": -1.3620281101466447
+        },
+        "lookahead": {
+          "points": 0.5574275237548229,
+          "regret": 0.04162057357573344,
+          "worst": 0.16394763864374637,
+          "worst_points": 2.066258668422209,
+          "changed": 0.0057933333333333335,
+          "commitments_changed": 0.0033333333333333335,
+          "signal_changed": 0.003253333333333334,
+          "queries": 0.006666666666666667,
+          "queried": 0.006666666666666667,
+          "hours": 0.00125,
+          "cash": 0.0033333333333333335,
+          "violations": 0,
+          "ms": 0.78283672,
+          "solves": 13.916666666666666,
+          "ci": [
+            0.038403856252412834,
+            0.0450087400124226
+          ],
+          "max_regret": 1.0000000000000002,
+          "max_points": 9.237466473888787,
+          "p95_family_worst": 0.4240799190667329,
+          "ms_median": 0.7621315,
+          "ms_p95": 1.0996780499999999,
+          "net_points_saved_per_query": 0.0421717925083942,
+          "net_points_saved_per_hour": 0.22491622671143574
+        }
+      },
+      "comparisons": {
+        "baseline": {
+          "policy": "ev",
+          "contender": "regret_reduction",
+          "absolute": 0.00047397216967742795,
+          "absolute_ci": [
+            8.698148983032842e-05,
+            0.001202347266320346
+          ],
+          "relative": 0.011380688178411202,
+          "relative_ci": [
+            0.0021705809756854097,
+            0.028103340767907176
+          ],
+          "meets_target": false
+        },
+        "query_baseline": {
+          "policy": "random_preference",
+          "contender": "regret_reduction",
+          "absolute": 0.00897573793528414,
+          "absolute_ci": [
+            0.007954265240117338,
+            0.010375919597423641
+          ],
+          "relative": 0.17898202657235462,
+          "relative_ci": [
+            0.15950473056784295,
+            0.20298951513364819
+          ],
+          "meets_target": true
+        }
+      },
+      "normalized_objective_acquisition": {
+        "absolute": 1.967666284507094e-05,
+        "ci": [
+          2.5346383120229515e-06,
+          4.377414028832464e-05
+        ]
+      }
+    },
+    "misspecified": {
+      "policies": {
+        "ev": {
+          "points": 0.568820021726766,
+          "regret": 0.04312805729273897,
+          "worst": 0.1686790396253518,
+          "worst_points": 2.0852199880710796,
+          "changed": 0.0,
+          "commitments_changed": 0.0,
+          "signal_changed": 0.0,
+          "queries": 0.0,
+          "queried": 0.0,
+          "hours": 0.0,
+          "cash": 0.0,
+          "violations": 0,
+          "ms": 0.08573609333333332,
+          "solves": 1.0,
+          "ci": [
+            0.04004455588713015,
+            0.046369907228054605
+          ],
+          "max_regret": 0.6788340079767501,
+          "max_points": 11.13516312139032,
+          "p95_family_worst": 0.41979420884318014,
+          "ms_median": 0.0758675,
+          "ms_p95": 0.1166081999999999,
+          "net_points_saved_per_query": null,
+          "net_points_saved_per_hour": null
+        },
+        "random_preference": {
+          "points": 0.7812548819289855,
+          "regret": 0.05821318072119604,
+          "worst": 0.1994829138654581,
+          "worst_points": 2.5483107213685017,
+          "changed": 0.95,
+          "commitments_changed": 0.11523333333333334,
+          "signal_changed": 0.65933,
+          "queries": 1.0,
+          "queried": 1.0,
+          "hours": 0.125,
+          "cash": 0.0,
+          "violations": 0,
+          "ms": 0.26747730166666667,
+          "solves": 3.0,
+          "ci": [
+            0.054337683722783046,
+            0.06240134573067603
+          ],
+          "max_regret": 0.8183520013115568,
+          "max_points": 13.355559080313878,
+          "p95_family_worst": 0.4893952960367299,
+          "ms_median": 0.25512199999999996,
+          "ms_p95": 0.35325255,
+          "net_points_saved_per_query": -0.21243486020221947,
+          "net_points_saved_per_hour": -1.6994788816177557
+        },
+        "raw_uncertainty": {
+          "points": 1.1553746167752315,
+          "regret": 0.08513700214413254,
+          "worst": 0.2313301779883194,
+          "worst_points": 3.0802029724384012,
+          "changed": 0.9525,
+          "commitments_changed": 0.19583333333333333,
+          "signal_changed": 0.10666666666666667,
+          "queries": 1.0,
+          "queried": 1.0,
+          "hours": 0.25,
+          "cash": 1.0,
+          "violations": 0,
+          "ms": 0.275613185,
+          "solves": 3.0,
+          "ci": [
+            0.08026408366272766,
+            0.09037032296584487
+          ],
+          "max_regret": 0.9197502068628302,
+          "max_points": 13.334732409613538,
+          "p95_family_worst": 0.5392597459291634,
+          "ms_median": 0.25044500000000003,
+          "ms_p95": 0.3773865999999999,
+          "net_points_saved_per_query": -0.5865545950484654,
+          "net_points_saved_per_hour": -2.3462183801938616
+        },
+        "evsi": {
+          "points": 0.7333575389015924,
+          "regret": 0.054681228605974845,
+          "worst": 0.1900176746222579,
+          "worst_points": 2.4533654278732957,
+          "changed": 0.23004666666666665,
+          "commitments_changed": 0.12602,
+          "signal_changed": 0.12592666666666666,
+          "queries": 0.24166666666666667,
+          "queried": 0.24166666666666667,
+          "hours": 0.058333333333333334,
+          "cash": 0.225,
+          "violations": 0,
+          "ms": 0.7747830033333333,
+          "solves": 14.043333333333333,
+          "ci": [
+            0.05012428321529797,
+            0.05947926325105769
+          ],
+          "max_regret": 0.8167232684283944,
+          "max_points": 13.334732409613538,
+          "p95_family_worst": 0.4880101635263181,
+          "ms_median": 0.76488,
+          "ms_p95": 1.0858473999999996,
+          "net_points_saved_per_query": -0.6808448986544539,
+          "net_points_saved_per_hour": -2.8206431515684516
+        },
+        "regret_reduction": {
+          "points": 0.7473667998059781,
+          "regret": 0.05569040095069211,
+          "worst": 0.18985059860522527,
+          "worst_points": 2.4824413363962377,
+          "changed": 0.6800466666666667,
+          "commitments_changed": 0.14023333333333332,
+          "signal_changed": 0.20011666666666666,
+          "queries": 0.25833333333333336,
+          "queried": 0.25833333333333336,
+          "hours": 0.06208333333333333,
+          "cash": 0.23833333333333334,
+          "violations": 0,
+          "ms": 0.7682817883333333,
+          "solves": 14.043333333333333,
+          "ci": [
+            0.05108050218094833,
+            0.060462462974082753
+          ],
+          "max_regret": 0.7519071230227268,
+          "max_points": 13.349175939261116,
+          "p95_family_worst": 0.4977989842473512,
+          "ms_median": 0.7597575,
+          "ms_p95": 1.07275985,
+          "net_points_saved_per_query": -0.6911488183711433,
+          "net_points_saved_per_hour": -2.8759212576517377
+        },
+        "lookahead": {
+          "points": 0.7333575389015924,
+          "regret": 0.054681228605974845,
+          "worst": 0.1900176746222579,
+          "worst_points": 2.4533654278732957,
+          "changed": 0.23004666666666665,
+          "commitments_changed": 0.12602,
+          "signal_changed": 0.12592666666666666,
+          "queries": 0.24166666666666667,
+          "queried": 0.24166666666666667,
+          "hours": 0.058333333333333334,
+          "cash": 0.225,
+          "violations": 0,
+          "ms": 0.7830773916666668,
+          "solves": 14.043333333333333,
+          "ci": [
+            0.05012428321529797,
+            0.05947926325105769
+          ],
+          "max_regret": 0.8167232684283944,
+          "max_points": 13.334732409613538,
+          "p95_family_worst": 0.4880101635263181,
+          "ms_median": 0.7746345,
+          "ms_p95": 1.0936841,
+          "net_points_saved_per_query": -0.6808448986544539,
+          "net_points_saved_per_hour": -2.8206431515684516
+        }
+      },
+      "comparisons": {
+        "baseline": {
+          "policy": "ev",
+          "contender": "regret_reduction",
+          "absolute": -0.012562343657953064,
+          "absolute_ci": [
+            -0.014505972618315321,
+            -0.010741757673923146
+          ],
+          "relative": -0.29128007256816657,
+          "relative_ci": [
+            -0.3241260577707242,
+            -0.2582631115900155
+          ],
+          "meets_target": false
+        },
+        "query_baseline": {
+          "policy": "random_preference",
+          "contender": "regret_reduction",
+          "absolute": 0.0025227797705039967,
+          "absolute_ci": [
+            -0.0002640975107030126,
+            0.0056327947546817355
+          ],
+          "relative": 0.04333691681590979,
+          "relative_ci": [
+            -0.004653993953449111,
+            0.09538202224840182
+          ],
+          "meets_target": false
+        }
+      },
+      "normalized_objective_acquisition": {
+        "absolute": -0.012686413781018568,
+        "ci": [
+          -0.014615986367241903,
+          -0.01085954809751918
+        ]
+      }
+    },
+    "correlated": {
+      "policies": {
+        "ev": {
+          "points": 0.38898701141243813,
+          "regret": 0.03068535098538669,
+          "worst": 0.08822300213227233,
+          "worst_points": 1.0929164101968412,
+          "changed": 0.0,
+          "commitments_changed": 0.0,
+          "signal_changed": 0.0,
+          "queries": 0.0,
+          "queried": 0.0,
+          "hours": 0.0,
+          "cash": 0.0,
+          "violations": 0,
+          "ms": 0.07859262833333333,
+          "solves": 1.0,
+          "ci": [
+            0.028087048971610587,
+            0.03329514496852825
+          ],
+          "max_regret": 0.49701160952503776,
+          "max_points": 5.86754582070748,
+          "p95_family_worst": 0.2523385936209176,
+          "ms_median": 0.0711755,
+          "ms_p95": 0.11789849999999999,
+          "net_points_saved_per_query": null,
+          "net_points_saved_per_hour": null
+        },
+        "random_preference": {
+          "points": 0.4817643633909883,
+          "regret": 0.036454436640980435,
+          "worst": 0.11483863383731067,
+          "worst_points": 1.4979901511302183,
+          "changed": 0.9437666666666666,
+          "commitments_changed": 0.10303333333333334,
+          "signal_changed": 0.6435666666666666,
+          "queries": 1.0,
+          "queried": 1.0,
+          "hours": 0.125,
+          "cash": 0.0,
+          "violations": 0,
+          "ms": 0.25751902,
+          "solves": 3.0,
+          "ci": [
+            0.03378706057049263,
+            0.03917789608312421
+          ],
+          "max_regret": 0.5352309730565783,
+          "max_points": 9.776095478491879,
+          "p95_family_worst": 0.3062360337815998,
+          "ms_median": 0.243595,
+          "ms_p95": 0.3639254999999997,
+          "net_points_saved_per_query": -0.0927773519785502,
+          "net_points_saved_per_hour": -0.7422188158284015
+        },
+        "raw_uncertainty": {
+          "points": 0.7313331012279789,
+          "regret": 0.0513637916563216,
+          "worst": 0.1750563443184556,
+          "worst_points": 2.6740539725431,
+          "changed": 0.9525,
+          "commitments_changed": 0.33916666666666667,
+          "signal_changed": 0.2791666666666667,
+          "queries": 1.0,
+          "queried": 1.0,
+          "hours": 0.25,
+          "cash": 1.0,
+          "violations": 0,
+          "ms": 0.25386208833333335,
+          "solves": 3.0,
+          "ci": [
+            0.04865280454202363,
+            0.05421921616420175
+          ],
+          "max_regret": 0.7644387642986478,
+          "max_points": 16.83628143624891,
+          "p95_family_worst": 0.42781145381356117,
+          "ms_median": 0.239244,
+          "ms_p95": 0.37244309999999964,
+          "net_points_saved_per_query": -0.34234608981554077,
+          "net_points_saved_per_hour": -1.369384359262163
+        },
+        "evsi": {
+          "points": 0.33201112944279726,
+          "regret": 0.025757558901782218,
+          "worst": 0.11275879251843063,
+          "worst_points": 1.5206909570932607,
+          "changed": 0.22556666666666667,
+          "commitments_changed": 0.13196666666666665,
+          "signal_changed": 0.1476,
+          "queries": 0.23333333333333334,
+          "queried": 0.23333333333333334,
+          "hours": 0.051041666666666666,
+          "cash": 0.175,
+          "violations": 0,
+          "ms": 0.7594834516666666,
+          "solves": 14.113333333333333,
+          "ci": [
+            0.023839846020408756,
+            0.027601029443155067
+          ],
+          "max_regret": 0.7644387642986478,
+          "max_points": 11.679434493774938,
+          "p95_family_worst": 0.3568942064424184,
+          "ms_median": 0.743428,
+          "ms_p95": 1.0348332,
+          "net_points_saved_per_query": 0.2441823512984609,
+          "net_points_saved_per_hour": 1.1162621773643926
+        },
+        "regret_reduction": {
+          "points": 0.33687945839826267,
+          "regret": 0.02533618804508687,
+          "worst": 0.11262832937343348,
+          "worst_points": 1.6231034563599018,
+          "changed": 0.6423666666666666,
+          "commitments_changed": 0.14876666666666666,
+          "signal_changed": 0.2041,
+          "queries": 0.25333333333333335,
+          "queried": 0.25333333333333335,
+          "hours": 0.05479166666666667,
+          "cash": 0.185,
+          "violations": 0,
+          "ms": 0.7628686566666666,
+          "solves": 14.113333333333333,
+          "ci": [
+            0.023474690056623202,
+            0.027128188663106192
+          ],
+          "max_regret": 0.7640556180578123,
+          "max_points": 11.687488289614969,
+          "p95_family_worst": 0.35894181647327844,
+          "ms_median": 0.7486710000000001,
+          "ms_p95": 1.0367743999999997,
+          "net_points_saved_per_query": 0.20568770926648208,
+          "net_points_saved_per_hour": 0.9510123744032024
+        },
+        "lookahead": {
+          "points": 0.33201112944279726,
+          "regret": 0.025757558901782218,
+          "worst": 0.11275879251843063,
+          "worst_points": 1.5206909570932607,
+          "changed": 0.22556666666666667,
+          "commitments_changed": 0.13196666666666665,
+          "signal_changed": 0.1476,
+          "queries": 0.23333333333333334,
+          "queried": 0.23333333333333334,
+          "hours": 0.051041666666666666,
+          "cash": 0.175,
+          "violations": 0,
+          "ms": 0.767765175,
+          "solves": 14.113333333333333,
+          "ci": [
+            0.023839846020408756,
+            0.027601029443155067
+          ],
+          "max_regret": 0.7644387642986478,
+          "max_points": 11.679434493774938,
+          "p95_family_worst": 0.3568942064424184,
+          "ms_median": 0.7525470000000001,
+          "ms_p95": 1.0489018499999998,
+          "net_points_saved_per_query": 0.2441823512984609,
+          "net_points_saved_per_hour": 1.1162621773643926
+        }
+      },
+      "comparisons": {
+        "baseline": {
+          "policy": "ev",
+          "contender": "regret_reduction",
+          "absolute": 0.005349162940299846,
+          "absolute_ci": [
+            0.004282447807031624,
+            0.006471448828236815
+          ],
+          "relative": 0.17432301630987623,
+          "relative_ci": [
+            0.14893121950419766,
+            0.19866469110510696
+          ],
+          "meets_target": true
+        },
+        "query_baseline": {
+          "policy": "random_preference",
+          "contender": "regret_reduction",
+          "absolute": 0.011118248595893575,
+          "absolute_ci": [
+            0.009593202593048022,
+            0.012840894797745493
+          ],
+          "relative": 0.30499027334837314,
+          "relative_ci": [
+            0.2749062551868799,
+            0.3371475331509802
+          ],
+          "meets_target": true
+        }
+      },
+      "normalized_objective_acquisition": {
+        "absolute": 0.0045802744895613165,
+        "ci": [
+          0.0036412312801928845,
+          0.005600210543661637
+        ]
+      }
+    },
+    "uninformative": {
+      "policies": {
+        "ev": {
+          "points": 0.5819267051219332,
+          "regret": 0.04315678817431827,
+          "worst": 0.16809574328607424,
+          "worst_points": 2.1366110770297695,
+          "changed": 0.0,
+          "commitments_changed": 0.0,
+          "signal_changed": 0.0,
+          "queries": 0.0,
+          "queried": 0.0,
+          "hours": 0.0,
+          "cash": 0.0,
+          "violations": 0,
+          "ms": 0.08243794833333333,
+          "solves": 1.0,
+          "ci": [
+            0.04017460531070037,
+            0.046143180284789934
+          ],
+          "max_regret": 0.6944975400608464,
+          "max_points": 8.699448404717769,
+          "p95_family_worst": 0.4066221598115527,
+          "ms_median": 0.07549600000000001,
+          "ms_p95": 0.131999,
+          "net_points_saved_per_query": null,
+          "net_points_saved_per_hour": null
+        },
+        "random_preference": {
+          "points": 0.720225344635301,
+          "regret": 0.05261422443375662,
+          "worst": 0.1787505246291158,
+          "worst_points": 2.3177204417228503,
+          "changed": 0.9416666666666667,
+          "commitments_changed": 0.043333333333333335,
+          "signal_changed": 0.0,
+          "queries": 1.0,
+          "queried": 1.0,
+          "hours": 0.125,
+          "cash": 0.0,
+          "violations": 0,
+          "ms": 0.270075295,
+          "solves": 3.0,
+          "ci": [
+            0.049086151276873324,
+            0.056259146702068184
+          ],
+          "max_regret": 0.7186492580964209,
+          "max_points": 9.497863691524135,
+          "p95_family_worst": 0.4194189021944484,
+          "ms_median": 0.257035,
+          "ms_p95": 0.37070554999999994,
+          "net_points_saved_per_query": -0.13829863951336774,
+          "net_points_saved_per_hour": -1.106389116106942
+        },
+        "raw_uncertainty": {
+          "points": 1.0566539157177766,
+          "regret": 0.07710840084132312,
+          "worst": 0.21085249051932306,
+          "worst_points": 2.74594751770694,
+          "changed": 0.945,
+          "commitments_changed": 0.11,
+          "signal_changed": 0.0,
+          "queries": 1.0,
+          "queried": 1.0,
+          "hours": 0.25,
+          "cash": 1.0,
+          "violations": 0,
+          "ms": 0.27251895,
+          "solves": 3.0,
+          "ci": [
+            0.07306791352074667,
+            0.08130739091979154
+          ],
+          "max_regret": 0.7323218811461931,
+          "max_points": 15.030457099249894,
+          "p95_family_worst": 0.45976780234273223,
+          "ms_median": 0.2542505,
+          "ms_p95": 0.39874004999999996,
+          "net_points_saved_per_query": -0.47472721059584333,
+          "net_points_saved_per_hour": -1.8989088423833733
+        },
+        "evsi": {
+          "points": 0.5819267051219332,
+          "regret": 0.04315678817431827,
+          "worst": 0.16809574328607424,
+          "worst_points": 2.1366110770297695,
+          "changed": 0.0,
+          "commitments_changed": 0.0,
+          "signal_changed": 0.0,
+          "queries": 0.0,
+          "queried": 0.0,
+          "hours": 0.0,
+          "cash": 0.0,
+          "violations": 0,
+          "ms": 0.7966040733333334,
+          "solves": 14.113333333333333,
+          "ci": [
+            0.04017460531070037,
+            0.046143180284789934
+          ],
+          "max_regret": 0.6944975400608464,
+          "max_points": 8.699448404717769,
+          "p95_family_worst": 0.4066221598115527,
+          "ms_median": 0.7716355,
+          "ms_p95": 1.1116373999999998,
+          "net_points_saved_per_query": null,
+          "net_points_saved_per_hour": null
+        },
+        "regret_reduction": {
+          "points": 0.5836260553749536,
+          "regret": 0.042917730386575016,
+          "worst": 0.1669221885172706,
+          "worst_points": 2.1518335648384848,
+          "changed": 0.5333333333333333,
+          "commitments_changed": 0.03166666666666667,
+          "signal_changed": 0.0,
+          "queries": 0.0,
+          "queried": 0.0,
+          "hours": 0.0,
+          "cash": 0.0,
+          "violations": 0,
+          "ms": 0.7999889816666667,
+          "solves": 14.113333333333333,
+          "ci": [
+            0.03994612661333379,
+            0.04590575854945213
+          ],
+          "max_regret": 0.6944975400608464,
+          "max_points": 8.699448404717769,
+          "p95_family_worst": 0.39966061202828523,
+          "ms_median": 0.768931,
+          "ms_p95": 1.1483421999999999,
+          "net_points_saved_per_query": null,
+          "net_points_saved_per_hour": null
+        },
+        "lookahead": {
+          "points": 0.5819267051219332,
+          "regret": 0.04315678817431827,
+          "worst": 0.16809574328607424,
+          "worst_points": 2.1366110770297695,
+          "changed": 0.0,
+          "commitments_changed": 0.0,
+          "signal_changed": 0.0,
+          "queries": 0.0,
+          "queried": 0.0,
+          "hours": 0.0,
+          "cash": 0.0,
+          "violations": 0,
+          "ms": 0.8082518133333334,
+          "solves": 14.113333333333333,
+          "ci": [
+            0.04017460531070037,
+            0.046143180284789934
+          ],
+          "max_regret": 0.6944975400608464,
+          "max_points": 8.699448404717769,
+          "p95_family_worst": 0.4066221598115527,
+          "ms_median": 0.768851,
+          "ms_p95": 1.1358951,
+          "net_points_saved_per_query": null,
+          "net_points_saved_per_hour": null
+        }
+      },
+      "comparisons": {
+        "baseline": {
+          "policy": "ev",
+          "contender": "regret_reduction",
+          "absolute": 0.00023905778774324649,
+          "absolute_ci": [
+            0.0001169508630207249,
+            0.0003856494118913071
+          ],
+          "relative": 0.005539285888876755,
+          "relative_ci": [
+            0.0027559901493637096,
+            0.008837816396277549
+          ],
+          "meets_target": false
+        },
+        "query_baseline": {
+          "policy": "random_preference",
+          "contender": "regret_reduction",
+          "absolute": 0.009696494047181557,
+          "absolute_ci": [
+            0.008268750114919765,
+            0.011884437628016395
+          ],
+          "relative": 0.1842941552695474,
+          "relative_ci": [
+            0.16003864366490567,
+            0.217268794032727
+          ],
+          "meets_target": true
+        }
+      },
+      "normalized_objective_acquisition": {
+        "absolute": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "cheap": {
+      "policies": {
+        "ev": {
+          "points": 0.5859589057058818,
+          "regret": 0.04359712007509972,
+          "worst": 0.16783835931437688,
+          "worst_points": 2.143118232305697,
+          "changed": 0.0,
+          "commitments_changed": 0.0,
+          "signal_changed": 0.0,
+          "queries": 0.0,
+          "queried": 0.0,
+          "hours": 0.0,
+          "cash": 0.0,
+          "violations": 0,
+          "ms": 0.08233229166666668,
+          "solves": 1.0,
+          "ci": [
+            0.04024864459282617,
+            0.0470177019736422
+          ],
+          "max_regret": 0.6643701576485562,
+          "max_points": 10.519004812614547,
+          "p95_family_worst": 0.4301408064720127,
+          "ms_median": 0.075687,
+          "ms_p95": 0.11276199999999999,
+          "net_points_saved_per_query": null,
+          "net_points_saved_per_hour": null
+        },
+        "random_preference": {
+          "points": 0.5676122088542994,
+          "regret": 0.041957752915171426,
+          "worst": 0.18646326456493645,
+          "worst_points": 2.3999867800059826,
+          "changed": 0.9357000000000001,
+          "commitments_changed": 0.0963,
+          "signal_changed": 0.6032333333333333,
+          "queries": 1.0,
+          "queried": 1.0,
+          "hours": 0.015625,
+          "cash": 0.0,
+          "violations": 0,
+          "ms": 0.2658339733333333,
+          "solves": 3.0,
+          "ci": [
+            0.03865425206935488,
+            0.04531402292293601
+          ],
+          "max_regret": 0.6733305636706118,
+          "max_points": 10.556491891393438,
+          "p95_family_worst": 0.453326255304433,
+          "ms_median": 0.252984,
+          "ms_p95": 0.3671965499999999,
+          "net_points_saved_per_query": 0.01834669685158241,
+          "net_points_saved_per_hour": 1.1741885985012743
+        },
+        "raw_uncertainty": {
+          "points": 0.6517625662623262,
+          "regret": 0.04656911440368592,
+          "worst": 0.1928431163635206,
+          "worst_points": 2.6660611598685486,
+          "changed": 0.94,
+          "commitments_changed": 0.16916666666666666,
+          "signal_changed": 0.105,
+          "queries": 1.0,
+          "queried": 1.0,
+          "hours": 0.03125,
+          "cash": 0.125,
+          "violations": 0,
+          "ms": 0.25943782666666665,
+          "solves": 3.0,
+          "ci": [
+            0.043182958508570464,
+            0.05006432814411047
+          ],
+          "max_regret": 0.824322306714674,
+          "max_points": 14.332002533800871,
+          "p95_family_worst": 0.4865148835779544,
+          "ms_median": 0.25284850000000003,
+          "ms_p95": 0.3422828999999998,
+          "net_points_saved_per_query": -0.06580366055644438,
+          "net_points_saved_per_hour": -2.10571713780622
+        },
+        "evsi": {
+          "points": 0.39654555493069765,
+          "regret": 0.028939291580576475,
+          "worst": 0.21216188812510245,
+          "worst_points": 2.931364060223368,
+          "changed": 0.7425,
+          "commitments_changed": 0.2543666666666667,
+          "signal_changed": 0.5013333333333333,
+          "queries": 0.7566666666666667,
+          "queried": 0.7566666666666667,
+          "hours": 0.019348958333333333,
+          "cash": 0.060208333333333336,
+          "violations": 0,
+          "ms": 0.7824699616666666,
+          "solves": 13.98,
+          "ci": [
+            0.026742233511731356,
+            0.03107207707726543
+          ],
+          "max_regret": 0.824322306714674,
+          "max_points": 11.870573803927648,
+          "p95_family_worst": 0.5052437123113286,
+          "ms_median": 0.765486,
+          "ms_p95": 1.09956705,
+          "net_points_saved_per_query": 0.2503260142403315,
+          "net_points_saved_per_hour": 9.789330645716113
+        },
+        "regret_reduction": {
+          "points": 0.39809379779981563,
+          "regret": 0.02885653000323017,
+          "worst": 0.21183265614125532,
+          "worst_points": 2.972906427633797,
+          "changed": 0.75,
+          "commitments_changed": 0.25909999999999994,
+          "signal_changed": 0.6248333333333334,
+          "queries": 0.7633333333333333,
+          "queried": 0.7633333333333333,
+          "hours": 0.019479166666666665,
+          "cash": 0.06041666666666667,
+          "violations": 0,
+          "ms": 0.7690658866666666,
+          "solves": 13.98,
+          "ci": [
+            0.026669822088261692,
+            0.030966450799055946
+          ],
+          "max_regret": 0.8243006987548872,
+          "max_points": 12.964034047188278,
+          "p95_family_worst": 0.5047697854293234,
+          "ms_median": 0.7579095,
+          "ms_p95": 1.0565002999999997,
+          "net_points_saved_per_query": 0.24611149507344918,
+          "net_points_saved_per_hour": 9.644411956675057
+        },
+        "lookahead": {
+          "points": 0.39654555493069765,
+          "regret": 0.028939291580576475,
+          "worst": 0.21216188812510245,
+          "worst_points": 2.931364060223368,
+          "changed": 0.7425,
+          "commitments_changed": 0.2543666666666667,
+          "signal_changed": 0.5013333333333333,
+          "queries": 0.7566666666666667,
+          "queried": 0.7566666666666667,
+          "hours": 0.019348958333333333,
+          "cash": 0.060208333333333336,
+          "violations": 0,
+          "ms": 0.7790943650000001,
+          "solves": 13.98,
+          "ci": [
+            0.026742233511731356,
+            0.03107207707726543
+          ],
+          "max_regret": 0.824322306714674,
+          "max_points": 11.870573803927648,
+          "p95_family_worst": 0.5052437123113286,
+          "ms_median": 0.7672635000000001,
+          "ms_p95": 1.0957591999999996,
+          "net_points_saved_per_query": 0.2503260142403315,
+          "net_points_saved_per_hour": 9.789330645716113
+        }
+      },
+      "comparisons": {
+        "baseline": {
+          "policy": "ev",
+          "contender": "regret_reduction",
+          "absolute": 0.014740590071869602,
+          "absolute_ci": [
+            0.013136549617712883,
+            0.016465201933719142
+          ],
+          "relative": 0.338109261494284,
+          "relative_ci": [
+            0.3167953470436725,
+            0.360162554426041
+          ],
+          "meets_target": true
+        },
+        "query_baseline": {
+          "policy": "random_preference",
+          "contender": "regret_reduction",
+          "absolute": 0.013101222911941265,
+          "absolute_ci": [
+            0.011471711552069403,
+            0.014765490824640175
+          ],
+          "relative": 0.31224796376557196,
+          "relative_ci": [
+            0.2891233173335676,
+            0.33559648734365105
+          ],
+          "meets_target": true
+        }
+      },
+      "normalized_objective_acquisition": {
+        "absolute": 0.014466873738450042,
+        "ci": [
+          0.012913364830945517,
+          0.01611011801534692
+        ]
+      }
+    },
+    "mixed_cost": {
+      "policies": {
+        "ev": {
+          "points": 0.5610851161342212,
+          "regret": 0.04158982623239418,
+          "worst": 0.16493664180305956,
+          "worst_points": 2.100494786547261,
+          "changed": 0.0,
+          "commitments_changed": 0.0,
+          "signal_changed": 0.0,
+          "queries": 0.0,
+          "queried": 0.0,
+          "hours": 0.0,
+          "cash": 0.0,
+          "violations": 0,
+          "ms": 0.07897732333333332,
+          "solves": 1.0,
+          "ci": [
+            0.03863963831465805,
+            0.04475197274336072
+          ],
+          "max_regret": 0.6306974834504178,
+          "max_points": 8.91968410518551,
+          "p95_family_worst": 0.4025843663594029,
+          "ms_median": 0.074455,
+          "ms_p95": 0.10653059999999999,
+          "net_points_saved_per_query": null,
+          "net_points_saved_per_hour": null
+        },
+        "random_preference": {
+          "points": 1.8205607079148665,
+          "regret": 0.12891341385194577,
+          "worst": 0.2919253180268701,
+          "worst_points": 3.991168903289675,
+          "changed": 0.9514,
+          "commitments_changed": 0.26199999999999996,
+          "signal_changed": 0.6226666666666667,
+          "queries": 1.0,
+          "queried": 1.0,
+          "hours": 0.8383854166666667,
+          "cash": 1.8529166666666668,
+          "violations": 0,
+          "ms": 0.2564357566666666,
+          "solves": 3.0,
+          "ci": [
+            0.12145196995307211,
+            0.13671688009753236
+          ],
+          "max_regret": 0.9031484968460474,
+          "max_points": 18.06980553284623,
+          "p95_family_worst": 0.5665091247537453,
+          "ms_median": 0.246284,
+          "ms_p95": 0.31120244999999996,
+          "net_points_saved_per_query": -1.2594755917806453,
+          "net_points_saved_per_hour": -1.5022632392488284
+        },
+        "raw_uncertainty": {
+          "points": 1.83007883205282,
+          "regret": 0.12529134651728085,
+          "worst": 0.2892606876070817,
+          "worst_points": 4.151011265664529,
+          "changed": 0.95,
+          "commitments_changed": 0.2975,
+          "signal_changed": 0.095,
+          "queries": 1.0,
+          "queried": 1.0,
+          "hours": 0.8034895833333333,
+          "cash": 1.8754166666666667,
+          "violations": 0,
+          "ms": 0.25131943500000004,
+          "solves": 3.0,
+          "ci": [
+            0.11793091090437989,
+            0.13311466348599163
+          ],
+          "max_regret": 0.9582260244728082,
+          "max_points": 16.486714575763347,
+          "p95_family_worst": 0.5921208690493899,
+          "ms_median": 0.246499,
+          "ms_p95": 0.30204855,
+          "net_points_saved_per_query": -1.2689937159185989,
+          "net_points_saved_per_hour": -1.5793530398416478
+        },
+        "evsi": {
+          "points": 0.5057897532028997,
+          "regret": 0.03735476146992825,
+          "worst": 0.1821784278829448,
+          "worst_points": 2.3896805427997263,
+          "changed": 0.22929999999999998,
+          "commitments_changed": 0.10223333333333333,
+          "signal_changed": 0.14859999999999998,
+          "queries": 0.24166666666666667,
+          "queried": 0.24166666666666667,
+          "hours": 0.04088541666666667,
+          "cash": 0.07375,
+          "violations": 0,
+          "ms": 0.74023692,
+          "solves": 13.886666666666667,
+          "ci": [
+            0.034788247767225236,
+            0.04012452009835114
+          ],
+          "max_regret": 0.7685315286928815,
+          "max_points": 11.459041286990065,
+          "p95_family_worst": 0.4770664963743654,
+          "ms_median": 0.723098,
+          "ms_p95": 0.9675453499999997,
+          "net_points_saved_per_query": 0.2288083983365029,
+          "net_points_saved_per_hour": 1.352447093352068
+        },
+        "regret_reduction": {
+          "points": 0.5075828838702294,
+          "regret": 0.03716460827146572,
+          "worst": 0.18185181290608715,
+          "worst_points": 2.414712134493646,
+          "changed": 0.59,
+          "commitments_changed": 0.11336666666666669,
+          "signal_changed": 0.19723333333333334,
+          "queries": 0.25166666666666665,
+          "queried": 0.25166666666666665,
+          "hours": 0.04375,
+          "cash": 0.06958333333333333,
+          "violations": 0,
+          "ms": 0.733185595,
+          "solves": 13.886666666666667,
+          "ci": [
+            0.03461850203824094,
+            0.039886703652616394
+          ],
+          "max_regret": 0.8143060241978375,
+          "max_points": 11.459041286990065,
+          "p95_family_worst": 0.47413693467462703,
+          "ms_median": 0.7128535,
+          "ms_p95": 0.9464947499999998,
+          "net_points_saved_per_query": 0.2125916513800997,
+          "net_points_saved_per_hour": 1.2229081660340972
+        },
+        "lookahead": {
+          "points": 0.5057897532028997,
+          "regret": 0.03735476146992825,
+          "worst": 0.1821784278829448,
+          "worst_points": 2.3896805427997263,
+          "changed": 0.22929999999999998,
+          "commitments_changed": 0.10223333333333333,
+          "signal_changed": 0.14859999999999998,
+          "queries": 0.24166666666666667,
+          "queried": 0.24166666666666667,
+          "hours": 0.04088541666666667,
+          "cash": 0.07375,
+          "violations": 0,
+          "ms": 0.7339319166666667,
+          "solves": 13.886666666666667,
+          "ci": [
+            0.034788247767225236,
+            0.04012452009835114
+          ],
+          "max_regret": 0.7685315286928815,
+          "max_points": 11.459041286990065,
+          "p95_family_worst": 0.4770664963743654,
+          "ms_median": 0.7149165,
+          "ms_p95": 0.96058565,
+          "net_points_saved_per_query": 0.2288083983365029,
+          "net_points_saved_per_hour": 1.352447093352068
+        }
+      },
+      "comparisons": {
+        "baseline": {
+          "policy": "ev",
+          "contender": "regret_reduction",
+          "absolute": 0.004425217960928471,
+          "absolute_ci": [
+            0.003526726369642139,
+            0.005413527964210107
+          ],
+          "relative": 0.1064014534756984,
+          "relative_ci": [
+            0.08753670924724255,
+            0.12632178848353187
+          ],
+          "meets_target": true
+        },
+        "query_baseline": {
+          "policy": "random_preference",
+          "contender": "regret_reduction",
+          "absolute": 0.09174880558047999,
+          "absolute_ci": [
+            0.084579237352234,
+            0.09930604358735169
+          ],
+          "relative": 0.7117087573667975,
+          "relative_ci": [
+            0.6893535918248369,
+            0.7335313457331963
+          ],
+          "meets_target": true
+        }
+      },
+      "normalized_objective_acquisition": {
+        "absolute": 0.004268608306627843,
+        "ci": [
+          0.003406246452645786,
+          0.0051963776504801535
+        ]
+      }
+    },
+    "unaffordable": {
+      "policies": {
+        "ev": {
+          "points": 0.4045280536270359,
+          "regret": 0.043145682729013805,
+          "worst": 0.16713240451094255,
+          "worst_points": 1.5501657587923148,
+          "changed": 0.0,
+          "commitments_changed": 0.0,
+          "signal_changed": 0.0,
+          "queries": 0.0,
+          "queried": 0.0,
+          "hours": 0.0,
+          "cash": 0.0,
+          "violations": 0,
+          "ms": 0.07977167166666668,
+          "solves": 1.0,
+          "ci": [
+            0.03952556309942587,
+            0.04701430755142416
+          ],
+          "max_regret": 1.0000000000000135,
+          "max_points": 10.408448605605543,
+          "p95_family_worst": 0.48137607654091735,
+          "ms_median": 0.073689,
+          "ms_p95": 0.11746754999999998,
+          "net_points_saved_per_query": null,
+          "net_points_saved_per_hour": null
+        },
+        "random_preference": {
+          "points": 0.4045280536270359,
+          "regret": 0.043145682729013805,
+          "worst": 0.16713240451094255,
+          "worst_points": 1.5501657587923148,
+          "changed": 0.0,
+          "commitments_changed": 0.0,
+          "signal_changed": 0.0,
+          "queries": 0.0,
+          "queried": 0.0,
+          "hours": 0.0,
+          "cash": 0.0,
+          "violations": 0,
+          "ms": 0.13680899166666668,
+          "solves": 1.0,
+          "ci": [
+            0.03952556309942587,
+            0.04701430755142416
+          ],
+          "max_regret": 1.0000000000000135,
+          "max_points": 10.408448605605543,
+          "p95_family_worst": 0.48137607654091735,
+          "ms_median": 0.13136399999999998,
+          "ms_p95": 0.183581,
+          "net_points_saved_per_query": null,
+          "net_points_saved_per_hour": null
+        },
+        "raw_uncertainty": {
+          "points": 0.4045280536270359,
+          "regret": 0.043145682729013805,
+          "worst": 0.16713240451094255,
+          "worst_points": 1.5501657587923148,
+          "changed": 0.0,
+          "commitments_changed": 0.0,
+          "signal_changed": 0.0,
+          "queries": 0.0,
+          "queried": 0.0,
+          "hours": 0.0,
+          "cash": 0.0,
+          "violations": 0,
+          "ms": 0.132831465,
+          "solves": 1.0,
+          "ci": [
+            0.03952556309942587,
+            0.04701430755142416
+          ],
+          "max_regret": 1.0000000000000135,
+          "max_points": 10.408448605605543,
+          "p95_family_worst": 0.48137607654091735,
+          "ms_median": 0.1261915,
+          "ms_p95": 0.18053249999999998,
+          "net_points_saved_per_query": null,
+          "net_points_saved_per_hour": null
+        },
+        "evsi": {
+          "points": 0.4045280536270359,
+          "regret": 0.043145682729013805,
+          "worst": 0.16713240451094255,
+          "worst_points": 1.5501657587923148,
+          "changed": 0.0,
+          "commitments_changed": 0.0,
+          "signal_changed": 0.0,
+          "queries": 0.0,
+          "queried": 0.0,
+          "hours": 0.0,
+          "cash": 0.0,
+          "violations": 0,
+          "ms": 0.13716086166666666,
+          "solves": 1.0,
+          "ci": [
+            0.03952556309942587,
+            0.04701430755142416
+          ],
+          "max_regret": 1.0000000000000135,
+          "max_points": 10.408448605605543,
+          "p95_family_worst": 0.48137607654091735,
+          "ms_median": 0.12420400000000001,
+          "ms_p95": 0.19784364999999993,
+          "net_points_saved_per_query": null,
+          "net_points_saved_per_hour": null
+        },
+        "regret_reduction": {
+          "points": 0.40731689593909615,
+          "regret": 0.042867529127145414,
+          "worst": 0.16530695055117475,
+          "worst_points": 1.554939014158963,
+          "changed": 0.5583333333333333,
+          "commitments_changed": 0.02666666666666667,
+          "signal_changed": 0.0,
+          "queries": 0.0,
+          "queried": 0.0,
+          "hours": 0.0,
+          "cash": 0.0,
+          "violations": 0,
+          "ms": 0.13373667333333336,
+          "solves": 1.0,
+          "ci": [
+            0.03933111695424046,
+            0.046694737600421185
+          ],
+          "max_regret": 1.0000000000000135,
+          "max_points": 10.408448605605543,
+          "p95_family_worst": 0.4780185533902749,
+          "ms_median": 0.12610100000000002,
+          "ms_p95": 0.20437374999999988,
+          "net_points_saved_per_query": null,
+          "net_points_saved_per_hour": null
+        },
+        "lookahead": {
+          "points": 0.4045280536270359,
+          "regret": 0.043145682729013805,
+          "worst": 0.16713240451094255,
+          "worst_points": 1.5501657587923148,
+          "changed": 0.0,
+          "commitments_changed": 0.0,
+          "signal_changed": 0.0,
+          "queries": 0.0,
+          "queried": 0.0,
+          "hours": 0.0,
+          "cash": 0.0,
+          "violations": 0,
+          "ms": 0.12785564666666666,
+          "solves": 1.0,
+          "ci": [
+            0.03952556309942587,
+            0.04701430755142416
+          ],
+          "max_regret": 1.0000000000000135,
+          "max_points": 10.408448605605543,
+          "p95_family_worst": 0.48137607654091735,
+          "ms_median": 0.12399850000000001,
+          "ms_p95": 0.17202999999999966,
+          "net_points_saved_per_query": null,
+          "net_points_saved_per_hour": null
+        }
+      },
+      "comparisons": {
+        "baseline": {
+          "policy": "ev",
+          "contender": "regret_reduction",
+          "absolute": 0.00027815360186837085,
+          "absolute_ci": [
+            0.00011976069519313154,
+            0.00047309453739189554
+          ],
+          "relative": 0.0064468466895141185,
+          "relative_ci": [
+            0.002839711568943996,
+            0.010779994646606308
+          ],
+          "meets_target": false
+        },
+        "query_baseline": {
+          "policy": "random_preference",
+          "contender": "regret_reduction",
+          "absolute": 0.00027815360186837085,
+          "absolute_ci": [
+            0.00011976069519313154,
+            0.00047309453739189554
+          ],
+          "relative": 0.0064468466895141185,
+          "relative_ci": [
+            0.002839711568943996,
+            0.010779994646606308
+          ],
+          "meets_target": false
+        }
+      },
+      "normalized_objective_acquisition": {
+        "absolute": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "aggregate": {
+      "policies": {
+        "ev": {
+          "points": 0.526841614354282,
+          "regret": 0.04106033886039766,
+          "worst": 0.15653061078731437,
+          "worst_points": 1.908052785545076,
+          "changed": 0.0,
+          "commitments_changed": 0.0,
+          "signal_changed": 0.0,
+          "queries": 0.0,
+          "queried": 0.0,
+          "hours": 0.0,
+          "cash": 0.0,
+          "violations": 0,
+          "ms": 0.081658266875,
+          "solves": 1.0,
+          "ci": [
+            0.03998523582638587,
+            0.04223673798104819
+          ],
+          "max_regret": 1.0000000000000135,
+          "max_points": 11.13516312139032,
+          "p95_family_worst": 0.41354458211354544,
+          "ms_median": 0.0746205,
+          "ms_p95": 0.1174545,
+          "net_points_saved_per_query": null,
+          "net_points_saved_per_hour": null
+        },
+        "random_preference": {
+          "points": 0.7626918160002202,
+          "regret": 0.05728549317515219,
+          "worst": 0.18831712073862225,
+          "worst_points": 2.3790089897768456,
+          "changed": 0.8261616666666667,
+          "commitments_changed": 0.09269333333333334,
+          "signal_changed": 0.4663470833333334,
+          "queries": 0.875,
+          "queried": 0.875,
+          "hours": 0.18487630208333333,
+          "cash": 0.23161458333333335,
+          "violations": 0,
+          "ms": 0.24933462333333334,
+          "solves": 2.75,
+          "ci": [
+            0.05581935193701167,
+            0.058778357421223934
+          ],
+          "max_regret": 1.0000000000000135,
+          "max_points": 18.06980553284623,
+          "p95_family_worst": 0.4743630443742828,
+          "ms_median": 0.2447715,
+          "ms_p95": 0.3578631000000001,
+          "net_points_saved_per_query": -0.2695430875953579,
+          "net_points_saved_per_hour": -1.2757189482274924
+        },
+        "raw_uncertainty": {
+          "points": 0.9804987872957921,
+          "regret": 0.07201591150449599,
+          "worst": 0.2126894018886026,
+          "worst_points": 2.8266164702992946,
+          "changed": 0.8291666666666667,
+          "commitments_changed": 0.17489583333333333,
+          "signal_changed": 0.0890625,
+          "queries": 0.875,
+          "queried": 0.875,
+          "hours": 0.2605924479166667,
+          "cash": 0.8750520833333333,
+          "violations": 0,
+          "ms": 0.2489555654166667,
+          "solves": 2.75,
+          "ci": [
+            0.07045501244494363,
+            0.07365682122623429
+          ],
+          "max_regret": 1.0000000000000135,
+          "max_points": 16.83628143624891,
+          "p95_family_worst": 0.5009796888474607,
+          "ms_median": 0.242563,
+          "ms_p95": 0.36525700000000005,
+          "net_points_saved_per_query": -0.5184653405045829,
+          "net_points_saved_per_hour": -1.7408684578863254
+        },
+        "evsi": {
+          "points": 0.5027109770846446,
+          "regret": 0.03903163274271762,
+          "worst": 0.17288170627847346,
+          "worst_points": 2.1902985773887873,
+          "changed": 0.209255,
+          "commitments_changed": 0.09311916666666666,
+          "signal_changed": 0.1327016666666667,
+          "queries": 0.21666666666666667,
+          "queried": 0.21666666666666667,
+          "hours": 0.028805338541666666,
+          "cash": 0.095078125,
+          "violations": 0,
+          "ms": 0.6978680629166667,
+          "solves": 12.383333333333333,
+          "ci": [
+            0.037950967193789605,
+            0.04019079207449935
+          ],
+          "max_regret": 1.0000000000000135,
+          "max_points": 13.334732409613538,
+          "p95_family_worst": 0.4606683308628115,
+          "ms_median": 0.723799,
+          "ms_p95": 1.07192305,
+          "net_points_saved_per_query": 0.11137217201371097,
+          "net_points_saved_per_hour": 0.8377140659094364
+        },
+        "regret_reduction": {
+          "points": 0.5065192847316955,
+          "regret": 0.03892821683814075,
+          "worst": 0.17214289996921286,
+          "worst_points": 2.2259336489349266,
+          "changed": 0.6201925,
+          "commitments_changed": 0.11071833333333334,
+          "signal_changed": 0.17820791666666666,
+          "queries": 0.225625,
+          "queried": 0.225625,
+          "hours": 0.030533854166666666,
+          "cash": 0.09854166666666667,
+          "violations": 0,
+          "ms": 0.6941174433333334,
+          "solves": 12.383333333333333,
+          "ci": [
+            0.037884129590696355,
+            0.04003809110356819
+          ],
+          "max_regret": 1.0000000000000135,
+          "max_points": 17.794805913621794,
+          "p95_family_worst": 0.4602075148459073,
+          "ms_median": 0.7183315,
+          "ms_p95": 1.0570066000000002,
+          "net_points_saved_per_query": 0.09007126702531418,
+          "net_points_saved_per_hour": 0.6655671279380145
+        },
+        "lookahead": {
+          "points": 0.5027109770846446,
+          "regret": 0.03903163274271762,
+          "worst": 0.17288170627847346,
+          "worst_points": 2.1902985773887873,
+          "changed": 0.209255,
+          "commitments_changed": 0.09311916666666666,
+          "signal_changed": 0.1327016666666667,
+          "queries": 0.21666666666666667,
+          "queried": 0.21666666666666667,
+          "hours": 0.028805338541666666,
+          "cash": 0.095078125,
+          "violations": 0,
+          "ms": 0.6973774006250001,
+          "solves": 12.383333333333333,
+          "ci": [
+            0.037950967193789605,
+            0.04019079207449935
+          ],
+          "max_regret": 1.0000000000000135,
+          "max_points": 13.334732409613538,
+          "p95_family_worst": 0.4606683308628115,
+          "ms_median": 0.7202895,
+          "ms_p95": 1.0601450000000001,
+          "net_points_saved_per_query": 0.11137217201371097,
+          "net_points_saved_per_hour": 0.8377140659094364
+        }
+      },
+      "comparisons": {
+        "baseline": {
+          "policy": "ev",
+          "contender": "regret_reduction",
+          "absolute": 0.0021321220222569673,
+          "absolute_ci": [
+            0.0017466824909188813,
+            0.0025128662760473086
+          ],
+          "relative": 0.051926556902173515,
+          "relative_ci": [
+            0.042740485300104145,
+            0.06099004718518554
+          ],
+          "meets_target": false
+        },
+        "query_baseline": {
+          "policy": "random_preference",
+          "contender": "regret_reduction",
+          "absolute": 0.018357276337011327,
+          "absolute_ci": [
+            0.017290191354348203,
+            0.019462566790587672
+          ],
+          "relative": 0.32045244475566304,
+          "relative_ci": [
+            0.3063793178573146,
+            0.33450520444076
+          ],
+          "meets_target": true
+        }
+      },
+      "normalized_objective_acquisition": {
+        "absolute": 0.001833556004682321,
+        "ci": [
+          0.001470473993292807,
+          0.002196429715036496
+        ]
+      }
+    }
+  },
+  "2": {
+    "moderate": {
+      "policies": {
+        "ev": {
+          "points": 0.5657184320677682,
+          "regret": 0.04153282835803598,
+          "worst": 0.1635014461143185,
+          "worst_points": 2.0914934089340056,
+          "changed": 0.0,
+          "commitments_changed": 0.0,
+          "signal_changed": 0.0,
+          "queries": 0.0,
+          "queried": 0.0,
+          "hours": 0.0,
+          "cash": 0.0,
+          "violations": 0,
+          "ms": 0.07476696833333334,
+          "solves": 1.0,
+          "ci": [
+            0.03862012574270106,
+            0.04445125137753837
+          ],
+          "max_regret": 0.6854835397438619,
+          "max_points": 8.837668918429154,
+          "p95_family_worst": 0.41210341466794176,
+          "ms_median": 0.0657825,
+          "ms_p95": 0.10189255,
+          "net_points_saved_per_query": null,
+          "net_points_saved_per_hour": null
+        },
+        "random_preference": {
+          "points": 0.7320570100547144,
+          "regret": 0.053238531906403104,
+          "worst": 0.2086773614286865,
+          "worst_points": 2.721823971307088,
+          "changed": 0.9389733333333333,
+          "commitments_changed": 0.09202666666666669,
+          "signal_changed": 0.4578733333333334,
+          "queries": 2.0,
+          "queried": 1.0,
+          "hours": 0.25,
+          "cash": 0.0,
+          "violations": 0,
+          "ms": 0.5708540383333334,
+          "solves": 7.0,
+          "ci": [
+            0.050109199489590285,
+            0.056320515324803255
+          ],
+          "max_regret": 0.7623904209207277,
+          "max_points": 13.251077086770277,
+          "p95_family_worst": 0.4744230236773483,
+          "ms_median": 0.508772,
+          "ms_p95": 0.7649387499999993,
+          "net_points_saved_per_query": -0.08316928899347309,
+          "net_points_saved_per_hour": -0.6653543119477847
+        },
+        "raw_uncertainty": {
+          "points": 1.3416134518543748,
+          "regret": 0.09708698573972117,
+          "worst": 0.28222833160511046,
+          "worst_points": 3.965463959865755,
+          "changed": 0.9479166666666666,
+          "commitments_changed": 0.28291666666666665,
+          "signal_changed": 0.17083333333333334,
+          "queries": 2.0,
+          "queried": 1.0,
+          "hours": 0.5,
+          "cash": 2.0,
+          "violations": 0,
+          "ms": 0.6036245083333334,
+          "solves": 7.0,
+          "ci": [
+            0.09260438028649645,
+            0.10155376116894242
+          ],
+          "max_regret": 0.8334123514966463,
+          "max_points": 15.991581929143702,
+          "p95_family_worst": 0.6020409426616554,
+          "ms_median": 0.5495565,
+          "ms_p95": 0.8339365999999999,
+          "net_points_saved_per_query": -0.3879475098933033,
+          "net_points_saved_per_hour": -1.5517900395732132
+        },
+        "evsi": {
+          "points": 0.5066205935160364,
+          "regret": 0.037326271930725505,
+          "worst": 0.18893984743793046,
+          "worst_points": 2.5254764911358247,
+          "changed": 0.24,
+          "commitments_changed": 0.12797999999999998,
+          "signal_changed": 0.13709666666666667,
+          "queries": 0.27893333333333337,
+          "queried": 0.25333333333333335,
+          "hours": 0.06530416666666668,
+          "cash": 0.24350000000000005,
+          "violations": 0,
+          "ms": 1.0954524583333336,
+          "solves": 19.69333333333333,
+          "ci": [
+            0.03482371975155981,
+            0.03983526719449924
+          ],
+          "max_regret": 0.8334123514966463,
+          "max_points": 13.631894946274372,
+          "p95_family_worst": 0.47439671702038505,
+          "ms_median": 0.8275779999999999,
+          "ms_p95": 2.42209875,
+          "net_points_saved_per_query": 0.211870836108025,
+          "net_points_saved_per_hour": 0.9049627545725532
+        },
+        "regret_reduction": {
+          "points": 0.507395445246351,
+          "regret": 0.03708879058144982,
+          "worst": 0.18929914163900988,
+          "worst_points": 2.594505742175428,
+          "changed": 0.65,
+          "commitments_changed": 0.13821666666666668,
+          "signal_changed": 0.1963,
+          "queries": 0.29850000000000004,
+          "queried": 0.27,
+          "hours": 0.06920833333333334,
+          "cash": 0.2551666666666667,
+          "violations": 0,
+          "ms": 1.1249160883333333,
+          "solves": 20.066666666666666,
+          "ci": [
+            0.0346327326844226,
+            0.03958037570450667
+          ],
+          "max_regret": 0.7455294120403876,
+          "max_points": 17.794805913621794,
+          "p95_family_worst": 0.4765661865202257,
+          "ms_median": 0.870026,
+          "ms_p95": 2.4581394999999993,
+          "net_points_saved_per_query": 0.19538689052401043,
+          "net_points_saved_per_hour": 0.8427162454629805
+        },
+        "lookahead": {
+          "points": 0.5034730528766511,
+          "regret": 0.0370575897417861,
+          "worst": 0.19418715953069599,
+          "worst_points": 2.63707174038756,
+          "changed": 0.2668666666666667,
+          "commitments_changed": 0.1307866666666667,
+          "signal_changed": 0.16138666666666668,
+          "queries": 0.34986666666666666,
+          "queried": 0.285,
+          "hours": 0.07541666666666667,
+          "cash": 0.2534666666666666,
+          "violations": 0,
+          "ms": 5.063535754999999,
+          "solves": 88.08,
+          "ci": [
+            0.03458791907061745,
+            0.039550025517764376
+          ],
+          "max_regret": 0.8334123514966463,
+          "max_points": 13.631894946274372,
+          "p95_family_worst": 0.5129156529471408,
+          "ms_median": 4.995537000000001,
+          "ms_p95": 8.00694915,
+          "net_points_saved_per_query": 0.1779117164380251,
+          "net_points_saved_per_hour": 0.8253530942468559
+        }
+      },
+      "comparisons": {
+        "baseline": {
+          "policy": "ev",
+          "contender": "regret_reduction",
+          "absolute": 0.004444037776586127,
+          "absolute_ci": [
+            0.003643885235959072,
+            0.0053060889498108815
+          ],
+          "relative": 0.10700060535911649,
+          "relative_ci": [
+            0.09100495370092097,
+            0.12358655167077234
+          ],
+          "meets_target": true
+        },
+        "query_baseline": {
+          "policy": "random_preference",
+          "contender": "regret_reduction",
+          "absolute": 0.016149741324953254,
+          "absolute_ci": [
+            0.01491611186275237,
+            0.017430043236749945
+          ],
+          "relative": 0.30334685699721364,
+          "relative_ci": [
+            0.28537969933286067,
+            0.3217803692405749
+          ],
+          "meets_target": true
+        }
+      },
+      "normalized_objective_acquisition": {
+        "absolute": 0.004350301093957509,
+        "ci": [
+          0.003569448311711518,
+          0.0051979677249757335
+        ]
+      }
+    },
+    "noisy": {
+      "policies": {
+        "ev": {
+          "points": 0.5577086690382121,
+          "regret": 0.04164705703619368,
+          "worst": 0.16383824951211914,
+          "worst_points": 2.064402622483639,
+          "changed": 0.0,
+          "commitments_changed": 0.0,
+          "signal_changed": 0.0,
+          "queries": 0.0,
+          "queried": 0.0,
+          "hours": 0.0,
+          "cash": 0.0,
+          "violations": 0,
+          "ms": 0.074413405,
+          "solves": 1.0,
+          "ci": [
+            0.03841265209009313,
+            0.045036759152684555
+          ],
+          "max_regret": 1.0000000000000002,
+          "max_points": 9.237466473888787,
+          "p95_family_worst": 0.4240799190667329,
+          "ms_median": 0.066548,
+          "ms_p95": 0.10870804999999997,
+          "net_points_saved_per_query": null,
+          "net_points_saved_per_hour": null
+        },
+        "random_preference": {
+          "points": 0.7915132668321673,
+          "regret": 0.05786195653126865,
+          "worst": 0.19155882887313666,
+          "worst_points": 2.473345509751035,
+          "changed": 0.9475288000000001,
+          "commitments_changed": 0.053851733333333346,
+          "signal_changed": 0.31381653333333337,
+          "queries": 2.0,
+          "queried": 1.0,
+          "hours": 0.25,
+          "cash": 0.0,
+          "violations": 0,
+          "ms": 0.5353003533333333,
+          "solves": 7.0,
+          "ci": [
+            0.054417534850850886,
+            0.061453407487309965
+          ],
+          "max_regret": 0.7190564464471625,
+          "max_points": 15.329912077405677,
+          "p95_family_worst": 0.46368266655473267,
+          "ms_median": 0.5089625,
+          "ms_p95": 0.7429420499999999,
+          "net_points_saved_per_query": -0.11690229889697756,
+          "net_points_saved_per_hour": -0.9352183911758205
+        },
+        "raw_uncertainty": {
+          "points": 1.540147708674481,
+          "regret": 0.11125939469280932,
+          "worst": 0.2595418172690328,
+          "worst_points": 3.465729365069371,
+          "changed": 0.9541666666666667,
+          "commitments_changed": 0.20333333333333334,
+          "signal_changed": 0.0475,
+          "queries": 2.0,
+          "queried": 1.0,
+          "hours": 0.5,
+          "cash": 2.0,
+          "violations": 0,
+          "ms": 0.5738451633333334,
+          "solves": 7.0,
+          "ci": [
+            0.10600920573289994,
+            0.11672362840699604
+          ],
+          "max_regret": 0.7803097037099912,
+          "max_points": 16.073467824582423,
+          "p95_family_worst": 0.5386727209223371,
+          "ms_median": 0.5452555,
+          "ms_p95": 0.8070311,
+          "net_points_saved_per_query": -0.49121951981813444,
+          "net_points_saved_per_hour": -1.9648780792725378
+        },
+        "evsi": {
+          "points": 0.5574139606234271,
+          "regret": 0.0416183612206291,
+          "worst": 0.16395772471695133,
+          "worst_points": 2.066258668422209,
+          "changed": 0.005431066666666667,
+          "commitments_changed": 0.002971066666666667,
+          "signal_changed": 0.002891066666666667,
+          "queries": 0.00746,
+          "queried": 0.006666666666666667,
+          "hours": 0.0013491666666666667,
+          "cash": 0.0033333333333333335,
+          "violations": 0,
+          "ms": 0.772745235,
+          "solves": 14.07,
+          "ci": [
+            0.03839945287791292,
+            0.045008629394667383
+          ],
+          "max_regret": 1.0000000000000002,
+          "max_points": 9.237466473888787,
+          "p95_family_worst": 0.4240799190667329,
+          "ms_median": 0.7596025,
+          "ms_p95": 1.0482132,
+          "net_points_saved_per_query": 0.03950514943499625,
+          "net_points_saved_per_hour": 0.2184373673515049
+        },
+        "regret_reduction": {
+          "points": 0.5596734593219254,
+          "regret": 0.041172375366877983,
+          "worst": 0.1624658882158579,
+          "worst_points": 2.079868510740204,
+          "changed": 0.5562644,
+          "commitments_changed": 0.028684399999999995,
+          "signal_changed": 0.0036844000000000004,
+          "queries": 0.009126666666666667,
+          "queried": 0.008333333333333333,
+          "hours": 0.0015575,
+          "cash": 0.0033333333333333335,
+          "violations": 0,
+          "ms": 0.7873928516666667,
+          "solves": 14.11,
+          "ci": [
+            0.038152351475076396,
+            0.044260195874012226
+          ],
+          "max_regret": 0.6930124447026094,
+          "max_points": 9.268398010674396,
+          "p95_family_worst": 0.433643905224868,
+          "ms_median": 0.7609845,
+          "ms_p95": 1.1302754999999998,
+          "net_points_saved_per_query": -0.21528016256901536,
+          "net_points_saved_per_hour": -1.2615025898640215
+        },
+        "lookahead": {
+          "points": 0.5574006522025411,
+          "regret": 0.041616564288480394,
+          "worst": 0.16396085275119426,
+          "worst_points": 2.066991540250126,
+          "changed": 0.005862133333333334,
+          "commitments_changed": 0.003402133333333334,
+          "signal_changed": 0.0033221333333333337,
+          "queries": 0.00992,
+          "queried": 0.008333333333333333,
+          "hours": 0.0016566666666666667,
+          "cash": 0.0033333333333333335,
+          "violations": 0,
+          "ms": 4.896824288333333,
+          "solves": 86.88333333333334,
+          "ci": [
+            0.038398852638112005,
+            0.04500576438346114
+          ],
+          "max_regret": 1.0000000000000002,
+          "max_points": 9.237466473888787,
+          "p95_family_worst": 0.4240799190667329,
+          "ms_median": 4.9720565,
+          "ms_p95": 7.8463354999999995,
+          "net_points_saved_per_query": 0.031050084241033712,
+          "net_points_saved_per_hour": 0.18592565533464048
+        }
+      },
+      "comparisons": {
+        "baseline": {
+          "policy": "ev",
+          "contender": "regret_reduction",
+          "absolute": 0.000474681669315663,
+          "absolute_ci": [
+            8.790124822804727e-05,
+            0.0012030338160572158
+          ],
+          "relative": 0.011397724187405034,
+          "relative_ci": [
+            0.0021881336849984443,
+            0.02812234591345007
+          ],
+          "meets_target": false
+        },
+        "query_baseline": {
+          "policy": "random_preference",
+          "contender": "regret_reduction",
+          "absolute": 0.016689581164390677,
+          "absolute_ci": [
+            0.015454310466229162,
+            0.018238319562917073
+          ],
+          "relative": 0.28843789883550863,
+          "relative_ci": [
+            0.26764124065434763,
+            0.3116500876355969
+          ],
+          "meets_target": true
+        }
+      },
+      "normalized_objective_acquisition": {
+        "absolute": 2.038616248330714e-05,
+        "ci": [
+          3.1878367492689287e-06,
+          4.479660997783126e-05
+        ]
+      }
+    },
+    "misspecified": {
+      "policies": {
+        "ev": {
+          "points": 0.568820021726766,
+          "regret": 0.04312805729273897,
+          "worst": 0.1686790396253518,
+          "worst_points": 2.0852199880710796,
+          "changed": 0.0,
+          "commitments_changed": 0.0,
+          "signal_changed": 0.0,
+          "queries": 0.0,
+          "queried": 0.0,
+          "hours": 0.0,
+          "cash": 0.0,
+          "violations": 0,
+          "ms": 0.07573773166666667,
+          "solves": 1.0,
+          "ci": [
+            0.04004455588713015,
+            0.046369907228054605
+          ],
+          "max_regret": 0.6788340079767501,
+          "max_points": 11.13516312139032,
+          "p95_family_worst": 0.41979420884318014,
+          "ms_median": 0.0659325,
+          "ms_p95": 0.13245219999999988,
+          "net_points_saved_per_query": null,
+          "net_points_saved_per_hour": null
+        },
+        "random_preference": {
+          "points": 0.896924356516585,
+          "regret": 0.06649267874670887,
+          "worst": 0.21797725651170852,
+          "worst_points": 2.8094826149141108,
+          "changed": 0.947549,
+          "commitments_changed": 0.10006843333333336,
+          "signal_changed": 0.3490572000000001,
+          "queries": 2.0,
+          "queried": 1.0,
+          "hours": 0.25,
+          "cash": 0.0,
+          "violations": 0,
+          "ms": 0.5374045266666666,
+          "solves": 7.0,
+          "ci": [
+            0.06251668302644266,
+            0.07077050504718305
+          ],
+          "max_regret": 0.8265745994622444,
+          "max_points": 13.736883989912513,
+          "p95_family_worst": 0.5012732806454309,
+          "ms_median": 0.5061225,
+          "ms_p95": 0.7297930499999999,
+          "net_points_saved_per_query": -0.16405216739490946,
+          "net_points_saved_per_hour": -1.3124173391592757
+        },
+        "raw_uncertainty": {
+          "points": 1.7081897507919996,
+          "regret": 0.12419680702731434,
+          "worst": 0.2911143916083639,
+          "worst_points": 4.08746170190631,
+          "changed": 0.95875,
+          "commitments_changed": 0.32333333333333336,
+          "signal_changed": 0.17958333333333334,
+          "queries": 2.0,
+          "queried": 1.0,
+          "hours": 0.5,
+          "cash": 2.0,
+          "violations": 0,
+          "ms": 0.5838506950000001,
+          "solves": 7.0,
+          "ci": [
+            0.1183150571829643,
+            0.13012504942649972
+          ],
+          "max_regret": 0.9656600439713598,
+          "max_points": 18.464691977473343,
+          "p95_family_worst": 0.6115327510177774,
+          "ms_median": 0.5441739999999999,
+          "ms_p95": 0.8241177499999995,
+          "net_points_saved_per_query": -0.5696848645326168,
+          "net_points_saved_per_hour": -2.278739458130467
+        },
+        "evsi": {
+          "points": 0.748020077451551,
+          "regret": 0.05576752968205363,
+          "worst": 0.19250272402816668,
+          "worst_points": 2.5027946316279857,
+          "changed": 0.22833823333333333,
+          "commitments_changed": 0.1259297,
+          "signal_changed": 0.12919303333333332,
+          "queries": 0.27595,
+          "queried": 0.24166666666666667,
+          "hours": 0.06564541666666666,
+          "cash": 0.24921333333333337,
+          "violations": 0,
+          "ms": 1.077043905,
+          "solves": 19.49,
+          "ci": [
+            0.05100865704464321,
+            0.060720038157862796
+          ],
+          "max_regret": 0.8791325851222439,
+          "max_points": 16.711746963339284,
+          "p95_family_worst": 0.509591477596193,
+          "ms_median": 0.840667,
+          "ms_p95": 2.4211041499999992,
+          "net_points_saved_per_query": -0.6493932079173218,
+          "net_points_saved_per_hour": -2.7298182390207733
+        },
+        "regret_reduction": {
+          "points": 0.7685366149336761,
+          "regret": 0.05718560773102322,
+          "worst": 0.19305101711162104,
+          "worst_points": 2.5500818091333355,
+          "changed": 0.6787432333333334,
+          "commitments_changed": 0.14431646666666664,
+          "signal_changed": 0.2017299,
+          "queries": 0.29590333333333335,
+          "queried": 0.25833333333333336,
+          "hours": 0.07032416666666667,
+          "cash": 0.26669000000000004,
+          "violations": 0,
+          "ms": 1.0907699533333335,
+          "solves": 19.83,
+          "ci": [
+            0.05229815784195222,
+            0.062258780941330326
+          ],
+          "max_regret": 0.8781585831862944,
+          "max_points": 16.719881510513055,
+          "p95_family_worst": 0.513268419039608,
+          "ms_median": 0.841288,
+          "ms_p95": 2.3856289499999996,
+          "net_points_saved_per_query": -0.6749386394438838,
+          "net_points_saved_per_hour": -2.8399425499566533
+        },
+        "lookahead": {
+          "points": 0.7635086465577422,
+          "regret": 0.05697925207457157,
+          "worst": 0.19686907221008984,
+          "worst_points": 2.609946512881008,
+          "changed": 0.24961156666666667,
+          "commitments_changed": 0.13225646666666668,
+          "signal_changed": 0.15011480000000002,
+          "queries": 0.33599666666666667,
+          "queried": 0.27,
+          "hours": 0.07379083333333333,
+          "cash": 0.25433,
+          "violations": 0,
+          "ms": 4.98537627,
+          "solves": 88.50333333333333,
+          "ci": [
+            0.05229278684536878,
+            0.06196477076613523
+          ],
+          "max_regret": 0.8791325851222439,
+          "max_points": 16.711746963339284,
+          "p95_family_worst": 0.5291814057843837,
+          "ms_median": 5.0074845,
+          "ms_p95": 7.814089849999998,
+          "net_points_saved_per_query": -0.5794361794193678,
+          "net_points_saved_per_hour": -2.638384959707861
+        }
+      },
+      "comparisons": {
+        "baseline": {
+          "policy": "ev",
+          "contender": "regret_reduction",
+          "absolute": -0.014057550438284189,
+          "absolute_ci": [
+            -0.016304163262481835,
+            -0.011939362100969462
+          ],
+          "relative": -0.3259490763255619,
+          "relative_ci": [
+            -0.36203759500760385,
+            -0.28851046991932827
+          ],
+          "meets_target": false
+        },
+        "query_baseline": {
+          "policy": "random_preference",
+          "contender": "regret_reduction",
+          "absolute": 0.009307071015685689,
+          "absolute_ci": [
+            0.006126643854398783,
+            0.012704461914609909
+          ],
+          "relative": 0.13997136513538877,
+          "relative_ci": [
+            0.09200980082647187,
+            0.1895034993875715
+          ],
+          "meets_target": true
+        }
+      },
+      "normalized_objective_acquisition": {
+        "absolute": -0.014181620561349686,
+        "ci": [
+          -0.016412525854270478,
+          -0.012054041314999587
+        ]
+      }
+    },
+    "correlated": {
+      "policies": {
+        "ev": {
+          "points": 0.38898701141243813,
+          "regret": 0.03068535098538669,
+          "worst": 0.08822300213227233,
+          "worst_points": 1.0929164101968412,
+          "changed": 0.0,
+          "commitments_changed": 0.0,
+          "signal_changed": 0.0,
+          "queries": 0.0,
+          "queried": 0.0,
+          "hours": 0.0,
+          "cash": 0.0,
+          "violations": 0,
+          "ms": 0.07195732833333333,
+          "solves": 1.0,
+          "ci": [
+            0.028087048971610587,
+            0.03329514496852825
+          ],
+          "max_regret": 0.49701160952503776,
+          "max_points": 5.86754582070748,
+          "p95_family_worst": 0.2523385936209176,
+          "ms_median": 0.0632185,
+          "ms_p95": 0.11829364999999993,
+          "net_points_saved_per_query": null,
+          "net_points_saved_per_hour": null
+        },
+        "random_preference": {
+          "points": 0.5743067420433109,
+          "regret": 0.043026925707650536,
+          "worst": 0.1343610081009763,
+          "worst_points": 1.7865920526893142,
+          "changed": 0.9440366666666667,
+          "commitments_changed": 0.11401000000000001,
+          "signal_changed": 0.47402000000000005,
+          "queries": 2.0,
+          "queried": 1.0,
+          "hours": 0.25,
+          "cash": 0.0,
+          "violations": 0,
+          "ms": 0.5252111016666667,
+          "solves": 7.0,
+          "ci": [
+            0.04024868544230771,
+            0.04582626063679988
+          ],
+          "max_regret": 0.6801135144231009,
+          "max_points": 11.747824955183152,
+          "p95_family_worst": 0.33639154574434044,
+          "ms_median": 0.4937445,
+          "ms_p95": 0.7556259999999994,
+          "net_points_saved_per_query": -0.09265986531543638,
+          "net_points_saved_per_hour": -0.741278922523491
+        },
+        "raw_uncertainty": {
+          "points": 0.795960823143543,
+          "regret": 0.055663046145077194,
+          "worst": 0.21258180573025712,
+          "worst_points": 3.287956907821841,
+          "changed": 0.9535500000000002,
+          "commitments_changed": 0.3530666666666667,
+          "signal_changed": 0.7232333333333333,
+          "queries": 2.0,
+          "queried": 1.0,
+          "hours": 0.37500000000000006,
+          "cash": 1.0,
+          "violations": 0,
+          "ms": 0.5511377583333333,
+          "solves": 7.0,
+          "ci": [
+            0.05288675169897923,
+            0.05858549868404979
+          ],
+          "max_regret": 0.7836647116125577,
+          "max_points": 16.940354551018316,
+          "p95_family_worst": 0.4805076410960589,
+          "ms_median": 0.5188065,
+          "ms_p95": 0.7964709999999999,
+          "net_points_saved_per_query": -0.20348690586555243,
+          "net_points_saved_per_hour": -1.0852634979496127
+        },
+        "evsi": {
+          "points": 0.32930144373912446,
+          "regret": 0.02557664037116211,
+          "worst": 0.1159514056800894,
+          "worst_points": 1.5842498236993665,
+          "changed": 0.22494333333333336,
+          "commitments_changed": 0.13020333333333337,
+          "signal_changed": 0.14847,
+          "queries": 0.26533333333333337,
+          "queried": 0.23333333333333334,
+          "hours": 0.056554166666666676,
+          "cash": 0.18710000000000002,
+          "violations": 0,
+          "ms": 1.0359578566666667,
+          "solves": 19.426666666666666,
+          "ci": [
+            0.02368853378797201,
+            0.027383525068262582
+          ],
+          "max_regret": 0.7891719537967794,
+          "max_points": 11.679434493774938,
+          "p95_family_worst": 0.4002786918363716,
+          "ms_median": 0.8034870000000001,
+          "ms_p95": 2.2365519999999997,
+          "net_points_saved_per_query": 0.22494560680897113,
+          "net_points_saved_per_hour": 1.05536994338726
+        },
+        "regret_reduction": {
+          "points": 0.3345378805556955,
+          "regret": 0.025126684829919352,
+          "worst": 0.11535085363334019,
+          "worst_points": 1.664711732092659,
+          "changed": 0.6421899999999999,
+          "commitments_changed": 0.14766333333333337,
+          "signal_changed": 0.20539,
+          "queries": 0.28046666666666664,
+          "queried": 0.25333333333333335,
+          "hours": 0.05917499999999999,
+          "cash": 0.19293333333333335,
+          "violations": 0,
+          "ms": 1.04835135,
+          "solves": 19.766666666666666,
+          "ci": [
+            0.02331063024937738,
+            0.0268769166395827
+          ],
+          "max_regret": 0.7640556180578123,
+          "max_points": 11.687488289614969,
+          "p95_family_worst": 0.3862119784004794,
+          "ms_median": 0.833472,
+          "ms_p95": 2.2291646,
+          "net_points_saved_per_query": 0.19413761893300205,
+          "net_points_saved_per_hour": 0.9201374035782449
+        },
+        "lookahead": {
+          "points": 0.32806037843478,
+          "regret": 0.025456728726115326,
+          "worst": 0.11940560720140188,
+          "worst_points": 1.643459053453903,
+          "changed": 0.23858666666666664,
+          "commitments_changed": 0.13635666666666665,
+          "signal_changed": 0.15992333333333333,
+          "queries": 0.3097666666666667,
+          "queried": 0.25333333333333335,
+          "hours": 0.06294166666666667,
+          "cash": 0.19376666666666667,
+          "violations": 0,
+          "ms": 4.8347394066666665,
+          "solves": 89.39333333333333,
+          "ci": [
+            0.023582448195880682,
+            0.02723959383274765
+          ],
+          "max_regret": 0.7891719537967794,
+          "max_points": 11.679434493774938,
+          "p95_family_worst": 0.40896831395821936,
+          "ms_median": 4.9252275,
+          "ms_p95": 7.291599849999998,
+          "net_points_saved_per_query": 0.19668556863550463,
+          "net_points_saved_per_hour": 0.967985695395072
+        }
+      },
+      "comparisons": {
+        "baseline": {
+          "policy": "ev",
+          "contender": "regret_reduction",
+          "absolute": 0.0055586661554673615,
+          "absolute_ci": [
+            0.00446965391663144,
+            0.006685263589453953
+          ],
+          "relative": 0.18115048311210669,
+          "relative_ci": [
+            0.1557098522632662,
+            0.20569802957180175
+          ],
+          "meets_target": true
+        },
+        "query_baseline": {
+          "policy": "random_preference",
+          "contender": "regret_reduction",
+          "absolute": 0.01790024087773117,
+          "absolute_ci": [
+            0.01625766700187537,
+            0.01968119207952994
+          ],
+          "relative": 0.4160241658759358,
+          "relative_ci": [
+            0.391910364670639,
+            0.4422088306579773
+          ],
+          "meets_target": true
+        }
+      },
+      "normalized_objective_acquisition": {
+        "absolute": 0.004789777704728836,
+        "ci": [
+          0.0038296097134666047,
+          0.0058219176781078436
+        ]
+      }
+    },
+    "uninformative": {
+      "policies": {
+        "ev": {
+          "points": 0.5819267051219332,
+          "regret": 0.04315678817431827,
+          "worst": 0.16809574328607424,
+          "worst_points": 2.1366110770297695,
+          "changed": 0.0,
+          "commitments_changed": 0.0,
+          "signal_changed": 0.0,
+          "queries": 0.0,
+          "queried": 0.0,
+          "hours": 0.0,
+          "cash": 0.0,
+          "violations": 0,
+          "ms": 0.07456133666666666,
+          "solves": 1.0,
+          "ci": [
+            0.04017460531070037,
+            0.046143180284789934
+          ],
+          "max_regret": 0.6944975400608464,
+          "max_points": 8.699448404717769,
+          "p95_family_worst": 0.4066221598115527,
+          "ms_median": 0.067119,
+          "ms_p95": 0.11298114999999993,
+          "net_points_saved_per_query": null,
+          "net_points_saved_per_hour": null
+        },
+        "random_preference": {
+          "points": 0.8297657158849656,
+          "regret": 0.060408789962843684,
+          "worst": 0.18756894142290942,
+          "worst_points": 2.4415068450937647,
+          "changed": 0.9416666666666667,
+          "commitments_changed": 0.055,
+          "signal_changed": 0.0,
+          "queries": 2.0,
+          "queried": 1.0,
+          "hours": 0.25,
+          "cash": 0.0,
+          "violations": 0,
+          "ms": 0.5486332150000001,
+          "solves": 7.0,
+          "ci": [
+            0.05681397278425879,
+            0.06411619663849151
+          ],
+          "max_regret": 0.7186492580964209,
+          "max_points": 9.642110199217406,
+          "p95_family_worst": 0.42725533321668085,
+          "ms_median": 0.5136784999999999,
+          "ms_p95": 0.7694657499999998,
+          "net_points_saved_per_query": -0.12391950538151619,
+          "net_points_saved_per_hour": -0.9913560430521295
+        },
+        "raw_uncertainty": {
+          "points": 1.553631898010657,
+          "regret": 0.11221855668446296,
+          "worst": 0.25469191101272953,
+          "worst_points": 3.3841679652465055,
+          "changed": 0.9516666666666667,
+          "commitments_changed": 0.21333333333333335,
+          "signal_changed": 0.0,
+          "queries": 2.0,
+          "queried": 1.0,
+          "hours": 0.5,
+          "cash": 2.0,
+          "violations": 0,
+          "ms": 0.5836521283333334,
+          "solves": 7.0,
+          "ci": [
+            0.10713762894326195,
+            0.11772717222300835
+          ],
+          "max_regret": 0.7531208603645158,
+          "max_points": 14.979814531724326,
+          "p95_family_worst": 0.5123186574468629,
+          "ms_median": 0.5489615,
+          "ms_p95": 0.81604855,
+          "net_points_saved_per_query": -0.48585259644436185,
+          "net_points_saved_per_hour": -1.9434103857774474
+        },
+        "evsi": {
+          "points": 0.5819267051219332,
+          "regret": 0.04315678817431827,
+          "worst": 0.16809574328607424,
+          "worst_points": 2.1366110770297695,
+          "changed": 0.0,
+          "commitments_changed": 0.0,
+          "signal_changed": 0.0,
+          "queries": 0.0,
+          "queried": 0.0,
+          "hours": 0.0,
+          "cash": 0.0,
+          "violations": 0,
+          "ms": 0.808249225,
+          "solves": 14.113333333333333,
+          "ci": [
+            0.04017460531070037,
+            0.046143180284789934
+          ],
+          "max_regret": 0.6944975400608464,
+          "max_points": 8.699448404717769,
+          "p95_family_worst": 0.4066221598115527,
+          "ms_median": 0.768205,
+          "ms_p95": 1.0758739499999996,
+          "net_points_saved_per_query": null,
+          "net_points_saved_per_hour": null
+        },
+        "regret_reduction": {
+          "points": 0.5836260553749536,
+          "regret": 0.042917730386575016,
+          "worst": 0.1669221885172706,
+          "worst_points": 2.1518335648384848,
+          "changed": 0.5333333333333333,
+          "commitments_changed": 0.03166666666666667,
+          "signal_changed": 0.0,
+          "queries": 0.0,
+          "queried": 0.0,
+          "hours": 0.0,
+          "cash": 0.0,
+          "violations": 0,
+          "ms": 0.7998907366666667,
+          "solves": 14.113333333333333,
+          "ci": [
+            0.03994612661333379,
+            0.04590575854945213
+          ],
+          "max_regret": 0.6944975400608464,
+          "max_points": 8.699448404717769,
+          "p95_family_worst": 0.39966061202828523,
+          "ms_median": 0.7753705,
+          "ms_p95": 1.1180516999999999,
+          "net_points_saved_per_query": null,
+          "net_points_saved_per_hour": null
+        },
+        "lookahead": {
+          "points": 0.5819267051219332,
+          "regret": 0.04315678817431827,
+          "worst": 0.16809574328607424,
+          "worst_points": 2.1366110770297695,
+          "changed": 0.0,
+          "commitments_changed": 0.0,
+          "signal_changed": 0.0,
+          "queries": 0.0,
+          "queried": 0.0,
+          "hours": 0.0,
+          "cash": 0.0,
+          "violations": 0,
+          "ms": 5.042539023333334,
+          "solves": 89.5,
+          "ci": [
+            0.04017460531070037,
+            0.046143180284789934
+          ],
+          "max_regret": 0.6944975400608464,
+          "max_points": 8.699448404717769,
+          "p95_family_worst": 0.4066221598115527,
+          "ms_median": 5.055129000000001,
+          "ms_p95": 7.9157293499999986,
+          "net_points_saved_per_query": null,
+          "net_points_saved_per_hour": null
+        }
+      },
+      "comparisons": {
+        "baseline": {
+          "policy": "ev",
+          "contender": "regret_reduction",
+          "absolute": 0.00023905778774324649,
+          "absolute_ci": [
+            0.0001169508630207249,
+            0.0003856494118913071
+          ],
+          "relative": 0.005539285888876755,
+          "relative_ci": [
+            0.0027559901493637096,
+            0.008837816396277549
+          ],
+          "meets_target": false
+        },
+        "query_baseline": {
+          "policy": "random_preference",
+          "contender": "regret_reduction",
+          "absolute": 0.017491059576268564,
+          "absolute_ci": [
+            0.015903392455434727,
+            0.019763657716948154
+          ],
+          "relative": 0.28954494183755386,
+          "relative_ci": [
+            0.2662961955382181,
+            0.31672943117097146
+          ],
+          "meets_target": true
+        }
+      },
+      "normalized_objective_acquisition": {
+        "absolute": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "cheap": {
+      "policies": {
+        "ev": {
+          "points": 0.5859589057058818,
+          "regret": 0.04359712007509972,
+          "worst": 0.16783835931437688,
+          "worst_points": 2.143118232305697,
+          "changed": 0.0,
+          "commitments_changed": 0.0,
+          "signal_changed": 0.0,
+          "queries": 0.0,
+          "queried": 0.0,
+          "hours": 0.0,
+          "cash": 0.0,
+          "violations": 0,
+          "ms": 0.071301035,
+          "solves": 1.0,
+          "ci": [
+            0.04024864459282617,
+            0.0470177019736422
+          ],
+          "max_regret": 0.6643701576485562,
+          "max_points": 10.519004812614547,
+          "p95_family_worst": 0.4301408064720127,
+          "ms_median": 0.0648255,
+          "ms_p95": 0.10429499999999998,
+          "net_points_saved_per_query": null,
+          "net_points_saved_per_hour": null
+        },
+        "random_preference": {
+          "points": 0.5637487178074995,
+          "regret": 0.04161379495939721,
+          "worst": 0.19703936229398472,
+          "worst_points": 2.5543457452696203,
+          "changed": 0.9362166666666667,
+          "commitments_changed": 0.09554333333333334,
+          "signal_changed": 0.4446100000000001,
+          "queries": 2.0,
+          "queried": 1.0,
+          "hours": 0.03125,
+          "cash": 0.0,
+          "violations": 0,
+          "ms": 0.526169125,
+          "solves": 7.0,
+          "ci": [
+            0.03830941102378806,
+            0.04494952588945753
+          ],
+          "max_regret": 0.8334342246396983,
+          "max_points": 13.10313627850502,
+          "p95_family_worst": 0.476135169346432,
+          "ms_median": 0.5078754999999999,
+          "ms_p95": 0.7110986499999999,
+          "net_points_saved_per_query": 0.01110509394919118,
+          "net_points_saved_per_hour": 0.7107260127482355
+        },
+        "raw_uncertainty": {
+          "points": 0.6284734436999163,
+          "regret": 0.04448885483508349,
+          "worst": 0.21729065675094078,
+          "worst_points": 3.1490901510572002,
+          "changed": 0.9454166666666667,
+          "commitments_changed": 0.23625,
+          "signal_changed": 0.18041666666666667,
+          "queries": 2.0,
+          "queried": 1.0,
+          "hours": 0.0625,
+          "cash": 0.25,
+          "violations": 0,
+          "ms": 0.5606994833333333,
+          "solves": 7.0,
+          "ci": [
+            0.04156327718112181,
+            0.047518097017223405
+          ],
+          "max_regret": 0.8285866707067717,
+          "max_points": 18.542652023191835,
+          "p95_family_worst": 0.5301912314239764,
+          "ms_median": 0.538521,
+          "ms_p95": 0.7505140499999999,
+          "net_points_saved_per_query": -0.021257268997017242,
+          "net_points_saved_per_hour": -0.6802326079045518
+        },
+        "evsi": {
+          "points": 0.34660439818524613,
+          "regret": 0.025110613152222305,
+          "worst": 0.2388544246258363,
+          "worst_points": 3.4085700524603144,
+          "changed": 0.7426333333333333,
+          "commitments_changed": 0.27541333333333334,
+          "signal_changed": 0.5667933333333334,
+          "queries": 1.2887,
+          "queried": 0.7566666666666667,
+          "hours": 0.030425000000000004,
+          "cash": 0.08231250000000001,
+          "violations": 0,
+          "ms": 1.6558596533333332,
+          "solves": 30.80666666666667,
+          "ci": [
+            0.02328208848755428,
+            0.026876398700233693
+          ],
+          "max_regret": 0.8367001074182359,
+          "max_points": 12.998521510310635,
+          "p95_family_worst": 0.5506753365872697,
+          "ms_median": 1.656312,
+          "ms_p95": 2.60883625,
+          "net_points_saved_per_query": 0.18573330295696105,
+          "net_points_saved_per_hour": 7.867033936586218
+        },
+        "regret_reduction": {
+          "points": 0.34606967495431656,
+          "regret": 0.024937973541428543,
+          "worst": 0.240447147154096,
+          "worst_points": 3.4818505985123784,
+          "changed": 0.7508999999999999,
+          "commitments_changed": 0.28157333333333334,
+          "signal_changed": 0.6296466666666667,
+          "queries": 1.3054333333333332,
+          "queried": 0.7633333333333333,
+          "hours": 0.030758333333333335,
+          "cash": 0.0828875,
+          "violations": 0,
+          "ms": 1.66411878,
+          "solves": 30.973333333333333,
+          "ci": [
+            0.023125558846766366,
+            0.02667860063915401
+          ],
+          "max_regret": 0.8367001074182359,
+          "max_points": 13.043020591678669,
+          "p95_family_worst": 0.5539221787694584,
+          "ms_median": 1.6686014999999998,
+          "ms_p95": 2.6146636499999993,
+          "net_points_saved_per_query": 0.1837621459680555,
+          "net_points_saved_per_hour": 7.799162202705996
+        },
+        "lookahead": {
+          "points": 0.3370417374256547,
+          "regret": 0.024413313573720626,
+          "worst": 0.25142134551805384,
+          "worst_points": 3.6825539440354875,
+          "changed": 0.7805,
+          "commitments_changed": 0.2856633333333334,
+          "signal_changed": 0.56848,
+          "queries": 1.3775333333333335,
+          "queried": 0.8016666666666666,
+          "hours": 0.032554687500000005,
+          "cash": 0.08824583333333334,
+          "violations": 0,
+          "ms": 4.889865188333333,
+          "solves": 87.90666666666667,
+          "ci": [
+            0.022633202560232824,
+            0.026149325421645407
+          ],
+          "max_regret": 0.8367001074182359,
+          "max_points": 16.61717507247988,
+          "p95_family_worst": 0.5646662687573553,
+          "ms_median": 4.707160999999999,
+          "ms_p95": 7.766638299999999,
+          "net_points_saved_per_query": 0.1806977459325077,
+          "net_points_saved_per_hour": 7.646123719671003
+        }
+      },
+      "comparisons": {
+        "baseline": {
+          "policy": "ev",
+          "contender": "regret_reduction",
+          "absolute": 0.018659146533671223,
+          "absolute_ci": [
+            0.016701361036699277,
+            0.020725847647029647
+          ],
+          "relative": 0.42799034664512825,
+          "relative_ci": [
+            0.40610673960407584,
+            0.44971757139801366
+          ],
+          "meets_target": true
+        },
+        "query_baseline": {
+          "policy": "random_preference",
+          "contender": "regret_reduction",
+          "absolute": 0.01667582141796872,
+          "absolute_ci": [
+            0.014823085577723386,
+            0.01864483246665057
+          ],
+          "relative": 0.4007282064574833,
+          "relative_ci": [
+            0.3788391801643176,
+            0.42284247330842706
+          ],
+          "meets_target": true
+        }
+      },
+      "normalized_objective_acquisition": {
+        "absolute": 0.01838543020025167,
+        "ci": [
+          0.016494696297114815,
+          0.020383692014189825
+        ]
+      }
+    },
+    "mixed_cost": {
+      "policies": {
+        "ev": {
+          "points": 0.5610851161342212,
+          "regret": 0.04158982623239418,
+          "worst": 0.16493664180305956,
+          "worst_points": 2.100494786547261,
+          "changed": 0.0,
+          "commitments_changed": 0.0,
+          "signal_changed": 0.0,
+          "queries": 0.0,
+          "queried": 0.0,
+          "hours": 0.0,
+          "cash": 0.0,
+          "violations": 0,
+          "ms": 0.07009969333333332,
+          "solves": 1.0,
+          "ci": [
+            0.03863963831465805,
+            0.04475197274336072
+          ],
+          "max_regret": 0.6306974834504178,
+          "max_points": 8.91968410518551,
+          "p95_family_worst": 0.4025843663594029,
+          "ms_median": 0.064335,
+          "ms_p95": 0.09547349999999999,
+          "net_points_saved_per_query": null,
+          "net_points_saved_per_hour": null
+        },
+        "random_preference": {
+          "points": 3.338008349886154,
+          "regret": 0.23077896853842253,
+          "worst": 0.41952957591233236,
+          "worst_points": 6.2589959474412415,
+          "changed": 0.9833966666666667,
+          "commitments_changed": 0.43903000000000003,
+          "signal_changed": 0.45486333333333345,
+          "queries": 1.9933333333333334,
+          "queried": 1.0,
+          "hours": 1.6095833333333334,
+          "cash": 3.682916666666667,
+          "violations": 0,
+          "ms": 0.5021086666666666,
+          "solves": 6.973333333333334,
+          "ci": [
+            0.2183246434333853,
+            0.24376758762171674
+          ],
+          "max_regret": 1.1675674594802954,
+          "max_points": 24.208260894513174,
+          "p95_family_worst": 0.7498775908788841,
+          "ms_median": 0.4923025,
+          "ms_p95": 0.62654415,
+          "net_points_saved_per_query": -1.3931053012133443,
+          "net_points_saved_per_hour": -1.725243531194574
+        },
+        "raw_uncertainty": {
+          "points": 3.3732540948193144,
+          "regret": 0.22836834976360487,
+          "worst": 0.4418276239602225,
+          "worst_points": 6.928001288226818,
+          "changed": 0.9825,
+          "commitments_changed": 0.49291666666666667,
+          "signal_changed": 0.15541666666666668,
+          "queries": 2.0,
+          "queried": 1.0,
+          "hours": 1.61421875,
+          "cash": 3.6954166666666666,
+          "violations": 0,
+          "ms": 0.539370285,
+          "solves": 7.0,
+          "ci": [
+            0.21581847400050463,
+            0.240918262420835
+          ],
+          "max_regret": 1.2082839726609447,
+          "max_points": 28.472394381305254,
+          "p95_family_worst": 0.8070001160308378,
+          "ms_median": 0.518181,
+          "ms_p95": 0.7057605,
+          "net_points_saved_per_query": -1.4060844893425466,
+          "net_points_saved_per_hour": -1.7421238470220304
+        },
+        "evsi": {
+          "points": 0.5024993516275426,
+          "regret": 0.03712816761265846,
+          "worst": 0.18426783672820238,
+          "worst_points": 2.419562446730031,
+          "changed": 0.23061666666666666,
+          "commitments_changed": 0.10496,
+          "signal_changed": 0.15514333333333333,
+          "queries": 0.2672333333333333,
+          "queried": 0.24166666666666667,
+          "hours": 0.04684062500000001,
+          "cash": 0.07850833333333335,
+          "violations": 0,
+          "ms": 1.0054057216666665,
+          "solves": 19.173333333333332,
+          "ci": [
+            0.034589945976623286,
+            0.03984229120996243
+          ],
+          "max_regret": 0.7685315286928815,
+          "max_points": 11.459041286990065,
+          "p95_family_worst": 0.48541908931824823,
+          "ms_median": 0.7838235,
+          "ms_p95": 2.3139546999999996,
+          "net_points_saved_per_query": 0.21923075155299476,
+          "net_points_saved_per_hour": 1.2507468571710691
+        },
+        "regret_reduction": {
+          "points": 0.5040902559363104,
+          "regret": 0.0369260029879185,
+          "worst": 0.18397388334684225,
+          "worst_points": 2.4561198150322565,
+          "changed": 0.59055,
+          "commitments_changed": 0.11571666666666668,
+          "signal_changed": 0.19813333333333333,
+          "queries": 0.2793,
+          "queried": 0.25166666666666665,
+          "hours": 0.048522916666666666,
+          "cash": 0.07901666666666667,
+          "violations": 0,
+          "ms": 1.0182189433333333,
+          "solves": 19.35333333333333,
+          "ci": [
+            0.03442142785772006,
+            0.03961515315092978
+          ],
+          "max_regret": 0.8143060241978375,
+          "max_points": 11.459041286990065,
+          "p95_family_worst": 0.4814941466377768,
+          "ms_median": 0.7995760000000001,
+          "ms_p95": 2.3154477499999997,
+          "net_points_saved_per_query": 0.20406323021092296,
+          "net_points_saved_per_hour": 1.1745967496027296
+        },
+        "lookahead": {
+          "points": 0.5001204160778734,
+          "regret": 0.03694096802349356,
+          "worst": 0.18837499418479983,
+          "worst_points": 2.4952111649995423,
+          "changed": 0.24699999999999997,
+          "commitments_changed": 0.10787666666666666,
+          "signal_changed": 0.16085999999999998,
+          "queries": 0.3052666666666667,
+          "queried": 0.26,
+          "hours": 0.054509375,
+          "cash": 0.08328333333333335,
+          "violations": 0,
+          "ms": 4.5640743383333335,
+          "solves": 85.82666666666667,
+          "ci": [
+            0.03439460156027157,
+            0.0396319416336799
+          ],
+          "max_regret": 0.7685315286928815,
+          "max_points": 12.314894367180052,
+          "p95_family_worst": 0.4969379103591985,
+          "ms_median": 3.8651865,
+          "ms_p95": 7.197489449999999,
+          "net_points_saved_per_query": 0.1997096529471974,
+          "net_points_saved_per_hour": 1.1184259598710826
+        }
+      },
+      "comparisons": {
+        "baseline": {
+          "policy": "ev",
+          "contender": "regret_reduction",
+          "absolute": 0.004663823244475687,
+          "absolute_ci": [
+            0.0037040389862610214,
+            0.005703700815067905
+          ],
+          "relative": 0.11213856048388704,
+          "relative_ci": [
+            0.09212642619243833,
+            0.13342113645633277
+          ],
+          "meets_target": true
+        },
+        "query_baseline": {
+          "policy": "random_preference",
+          "contender": "regret_reduction",
+          "absolute": 0.19385296555050383,
+          "absolute_ci": [
+            0.18156773134770546,
+            0.20665203011179825
+          ],
+          "relative": 0.8399940721557965,
+          "relative_ci": [
+            0.8269432530912425,
+            0.8526221341437342
+          ],
+          "meets_target": true
+        }
+      },
+      "normalized_objective_acquisition": {
+        "absolute": 0.004507213590175062,
+        "ci": [
+          0.003590694722735486,
+          0.005485233705567345
+        ]
+      }
+    },
+    "unaffordable": {
+      "policies": {
+        "ev": {
+          "points": 0.4045280536270359,
+          "regret": 0.043145682729013805,
+          "worst": 0.16713240451094255,
+          "worst_points": 1.5501657587923148,
+          "changed": 0.0,
+          "commitments_changed": 0.0,
+          "signal_changed": 0.0,
+          "queries": 0.0,
+          "queried": 0.0,
+          "hours": 0.0,
+          "cash": 0.0,
+          "violations": 0,
+          "ms": 0.07062432166666667,
+          "solves": 1.0,
+          "ci": [
+            0.03952556309942587,
+            0.04701430755142416
+          ],
+          "max_regret": 1.0000000000000135,
+          "max_points": 10.408448605605543,
+          "p95_family_worst": 0.48137607654091735,
+          "ms_median": 0.0632785,
+          "ms_p95": 0.11015159999999993,
+          "net_points_saved_per_query": null,
+          "net_points_saved_per_hour": null
+        },
+        "random_preference": {
+          "points": 0.4045280536270359,
+          "regret": 0.043145682729013805,
+          "worst": 0.16713240451094255,
+          "worst_points": 1.5501657587923148,
+          "changed": 0.0,
+          "commitments_changed": 0.0,
+          "signal_changed": 0.0,
+          "queries": 0.0,
+          "queried": 0.0,
+          "hours": 0.0,
+          "cash": 0.0,
+          "violations": 0,
+          "ms": 0.13308838833333336,
+          "solves": 1.0,
+          "ci": [
+            0.03952556309942587,
+            0.04701430755142416
+          ],
+          "max_regret": 1.0000000000000135,
+          "max_points": 10.408448605605543,
+          "p95_family_worst": 0.48137607654091735,
+          "ms_median": 0.12083849999999999,
+          "ms_p95": 0.18328774999999983,
+          "net_points_saved_per_query": null,
+          "net_points_saved_per_hour": null
+        },
+        "raw_uncertainty": {
+          "points": 0.4045280536270359,
+          "regret": 0.043145682729013805,
+          "worst": 0.16713240451094255,
+          "worst_points": 1.5501657587923148,
+          "changed": 0.0,
+          "commitments_changed": 0.0,
+          "signal_changed": 0.0,
+          "queries": 0.0,
+          "queried": 0.0,
+          "hours": 0.0,
+          "cash": 0.0,
+          "violations": 0,
+          "ms": 0.12801515166666666,
+          "solves": 1.0,
+          "ci": [
+            0.03952556309942587,
+            0.04701430755142416
+          ],
+          "max_regret": 1.0000000000000135,
+          "max_points": 10.408448605605543,
+          "p95_family_worst": 0.48137607654091735,
+          "ms_median": 0.12199099999999999,
+          "ms_p95": 0.18315704999999996,
+          "net_points_saved_per_query": null,
+          "net_points_saved_per_hour": null
+        },
+        "evsi": {
+          "points": 0.4045280536270359,
+          "regret": 0.043145682729013805,
+          "worst": 0.16713240451094255,
+          "worst_points": 1.5501657587923148,
+          "changed": 0.0,
+          "commitments_changed": 0.0,
+          "signal_changed": 0.0,
+          "queries": 0.0,
+          "queried": 0.0,
+          "hours": 0.0,
+          "cash": 0.0,
+          "violations": 0,
+          "ms": 0.129704585,
+          "solves": 1.0,
+          "ci": [
+            0.03952556309942587,
+            0.04701430755142416
+          ],
+          "max_regret": 1.0000000000000135,
+          "max_points": 10.408448605605543,
+          "p95_family_worst": 0.48137607654091735,
+          "ms_median": 0.12256600000000001,
+          "ms_p95": 0.188861,
+          "net_points_saved_per_query": null,
+          "net_points_saved_per_hour": null
+        },
+        "regret_reduction": {
+          "points": 0.40731689593909615,
+          "regret": 0.042867529127145414,
+          "worst": 0.16530695055117475,
+          "worst_points": 1.554939014158963,
+          "changed": 0.5583333333333333,
+          "commitments_changed": 0.02666666666666667,
+          "signal_changed": 0.0,
+          "queries": 0.0,
+          "queried": 0.0,
+          "hours": 0.0,
+          "cash": 0.0,
+          "violations": 0,
+          "ms": 0.13106375833333334,
+          "solves": 1.0,
+          "ci": [
+            0.03933111695424046,
+            0.046694737600421185
+          ],
+          "max_regret": 1.0000000000000135,
+          "max_points": 10.408448605605543,
+          "p95_family_worst": 0.4780185533902749,
+          "ms_median": 0.124393,
+          "ms_p95": 0.188282,
+          "net_points_saved_per_query": null,
+          "net_points_saved_per_hour": null
+        },
+        "lookahead": {
+          "points": 0.4045280536270359,
+          "regret": 0.043145682729013805,
+          "worst": 0.16713240451094255,
+          "worst_points": 1.5501657587923148,
+          "changed": 0.0,
+          "commitments_changed": 0.0,
+          "signal_changed": 0.0,
+          "queries": 0.0,
+          "queried": 0.0,
+          "hours": 0.0,
+          "cash": 0.0,
+          "violations": 0,
+          "ms": 0.12739428666666666,
+          "solves": 1.0,
+          "ci": [
+            0.03952556309942587,
+            0.04701430755142416
+          ],
+          "max_regret": 1.0000000000000135,
+          "max_points": 10.408448605605543,
+          "p95_family_worst": 0.48137607654091735,
+          "ms_median": 0.1225165,
+          "ms_p95": 0.17690219999999987,
+          "net_points_saved_per_query": null,
+          "net_points_saved_per_hour": null
+        }
+      },
+      "comparisons": {
+        "baseline": {
+          "policy": "ev",
+          "contender": "regret_reduction",
+          "absolute": 0.00027815360186837085,
+          "absolute_ci": [
+            0.00011976069519313154,
+            0.00047309453739189554
+          ],
+          "relative": 0.0064468466895141185,
+          "relative_ci": [
+            0.002839711568943996,
+            0.010779994646606308
+          ],
+          "meets_target": false
+        },
+        "query_baseline": {
+          "policy": "random_preference",
+          "contender": "regret_reduction",
+          "absolute": 0.00027815360186837085,
+          "absolute_ci": [
+            0.00011976069519313154,
+            0.00047309453739189554
+          ],
+          "relative": 0.0064468466895141185,
+          "relative_ci": [
+            0.002839711568943996,
+            0.010779994646606308
+          ],
+          "meets_target": false
+        }
+      },
+      "normalized_objective_acquisition": {
+        "absolute": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "aggregate": {
+      "policies": {
+        "ev": {
+          "points": 0.526841614354282,
+          "regret": 0.04106033886039766,
+          "worst": 0.15653061078731437,
+          "worst_points": 1.908052785545076,
+          "changed": 0.0,
+          "commitments_changed": 0.0,
+          "signal_changed": 0.0,
+          "queries": 0.0,
+          "queried": 0.0,
+          "hours": 0.0,
+          "cash": 0.0,
+          "violations": 0,
+          "ms": 0.0729327275,
+          "solves": 1.0,
+          "ci": [
+            0.03998523582638587,
+            0.04223673798104819
+          ],
+          "max_regret": 1.0000000000000135,
+          "max_points": 11.13516312139032,
+          "p95_family_worst": 0.41354458211354544,
+          "ms_median": 0.065056,
+          "ms_p95": 0.10943400000000007,
+          "net_points_saved_per_query": null,
+          "net_points_saved_per_hour": null
+        },
+        "random_preference": {
+          "points": 1.016356526581554,
+          "regret": 0.07457091613521354,
+          "worst": 0.21548059238183465,
+          "worst_points": 2.824532305657311,
+          "changed": 0.829920975,
+          "commitments_changed": 0.11869127083333335,
+          "signal_changed": 0.3117800500000001,
+          "queries": 1.7491666666666668,
+          "queried": 0.875,
+          "hours": 0.36135416666666664,
+          "cash": 0.46036458333333335,
+          "violations": 0,
+          "ms": 0.48484617687500003,
+          "solves": 6.246666666666667,
+          "ci": [
+            0.07262998336618234,
+            0.07652735534543907
+          ],
+          "max_regret": 1.1675674594802954,
+          "max_points": 24.208260894513174,
+          "p95_family_worst": 0.5406881994959688,
+          "ms_median": 0.49347399999999997,
+          "ms_p95": 0.7100970500000001,
+          "net_points_saved_per_query": -0.27985607178309974,
+          "net_points_saved_per_hour": -1.3546679611939496
+        },
+        "raw_uncertainty": {
+          "points": 1.4182249030776652,
+          "regret": 0.10205345970213589,
+          "worst": 0.26580111780595,
+          "worst_points": 3.7272546372482642,
+          "changed": 0.8367458333333334,
+          "commitments_changed": 0.26314375,
+          "signal_changed": 0.1821229166666667,
+          "queries": 1.75,
+          "queried": 0.875,
+          "hours": 0.50646484375,
+          "cash": 1.6181770833333333,
+          "violations": 0,
+          "ms": 0.5155243966666667,
+          "solves": 6.25,
+          "ci": [
+            0.09992056444209031,
+            0.10425660546804182
+          ],
+          "max_regret": 1.2082839726609447,
+          "max_points": 28.472394381305254,
+          "p95_family_worst": 0.6123670464707902,
+          "ms_median": 0.5233840000000001,
+          "ms_p95": 0.7786035,
+          "net_points_saved_per_query": -0.5093618792705047,
+          "net_points_saved_per_hour": -1.7600101956205785
+        },
+        "evsi": {
+          "points": 0.4971143229864871,
+          "regret": 0.03860375685909789,
+          "worst": 0.17746276387677418,
+          "worst_points": 2.274211118737227,
+          "changed": 0.20899532916666666,
+          "commitments_changed": 0.09593217916666667,
+          "signal_changed": 0.14244842916666667,
+          "queries": 0.29795125000000006,
+          "queried": 0.21666666666666667,
+          "hours": 0.03326481770833334,
+          "cash": 0.10549593750000001,
+          "violations": 0,
+          "ms": 0.9475523300000002,
+          "solves": 17.221666666666668,
+          "ci": [
+            0.0375200302947805,
+            0.039760099804433444
+          ],
+          "max_regret": 1.0000000000000135,
+          "max_points": 16.711746963339284,
+          "p95_family_worst": 0.47901546956704033,
+          "ms_median": 0.773463,
+          "ms_p95": 2.32513105,
+          "net_points_saved_per_query": 0.099772333117565,
+          "net_points_saved_per_hour": 0.8936556222386199
+        },
+        "regret_reduction": {
+          "points": 0.5014057852827906,
+          "regret": 0.03852783681904223,
+          "worst": 0.17710213377115158,
+          "worst_points": 2.316738848335463,
+          "changed": 0.6200392875,
+          "commitments_changed": 0.11431302500000001,
+          "signal_changed": 0.1793605375,
+          "queries": 0.30859125,
+          "queried": 0.225625,
+          "hours": 0.034943281250000006,
+          "cash": 0.11000343750000001,
+          "violations": 0,
+          "ms": 0.9580903077083334,
+          "solves": 17.401666666666667,
+          "ci": [
+            0.03746356729268738,
+            0.039665468929041534
+          ],
+          "max_regret": 1.0000000000000135,
+          "max_points": 17.794805913621794,
+          "p95_family_worst": 0.47990853767689584,
+          "ms_median": 0.7808185000000001,
+          "ms_p95": 2.3286825,
+          "net_points_saved_per_query": 0.08242563284439026,
+          "net_points_saved_per_hour": 0.7279175899227105
+        },
+        "lookahead": {
+          "points": 0.49700745529052637,
+          "regret": 0.038595860916437456,
+          "worst": 0.18118089739915655,
+          "worst_points": 2.352751348978714,
+          "changed": 0.22355337916666665,
+          "commitments_changed": 0.09954274166666667,
+          "signal_changed": 0.1505108666666667,
+          "queries": 0.33604375000000003,
+          "queried": 0.23479166666666668,
+          "hours": 0.03760873697916667,
+          "cash": 0.10955322916666667,
+          "violations": 0,
+          "ms": 4.300543569583333,
+          "solves": 77.13666666666667,
+          "ci": [
+            0.037498415333971635,
+            0.039768938472259846
+          ],
+          "max_regret": 1.0000000000000135,
+          "max_points": 16.711746963339284,
+          "p95_family_worst": 0.494909182555609,
+          "ms_median": 4.0445015,
+          "ms_p95": 7.6759062,
+          "net_points_saved_per_query": 0.08878058009933419,
+          "net_points_saved_per_hour": 0.7932773461731046
+        }
+      },
+      "comparisons": {
+        "baseline": {
+          "policy": "ev",
+          "contender": "regret_reduction",
+          "absolute": 0.002532502041355439,
+          "absolute_ci": [
+            0.0021022381057783667,
+            0.002966854536262423
+          ],
+          "relative": 0.0616775728511586,
+          "relative_ci": [
+            0.051254085244953694,
+            0.07179410160860622
+          ],
+          "meets_target": false
+        },
+        "query_baseline": {
+          "policy": "random_preference",
+          "contender": "regret_reduction",
+          "absolute": 0.03604307931617129,
+          "absolute_ci": [
+            0.03443268740805804,
+            0.03778178629059235
+          ],
+          "relative": 0.48333963405809877,
+          "relative_ci": [
+            0.46923496366159506,
+            0.4975276588672375
+          ],
+          "meets_target": true
+        }
+      },
+      "normalized_objective_acquisition": {
+        "absolute": 0.002233936023780837,
+        "ci": [
+          0.0018195619088715621,
+          0.0026491063154107882
+        ]
+      }
+    }
+  }
+}
