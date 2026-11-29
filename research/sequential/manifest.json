@@ -1,0 +1,6 @@
+{
+  "history": {"seed": 20261120, "episodes": 600},
+  "development": {"seed": 20261125, "episodes_per_scenario": 40},
+  "heldout": {"seed": 20261129, "episodes_per_scenario": 400},
+  "bootstrap": {"seed": 20261201, "replicates": 4000}
+}

@@ -1,0 +1,7 @@
+{
+  "portfolio_cases": 512,
+  "two_slot_cases": 64,
+  "max_portfolio_error": 8.881784197001252e-16,
+  "max_two_slot_error": 8.881784197001252e-16,
+  "bayes_and_transition_checks": "passed"
+}
